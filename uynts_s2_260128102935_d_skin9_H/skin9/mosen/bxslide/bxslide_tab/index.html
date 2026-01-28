@@ -1,0 +1,81 @@
+<link href="/mosen/bxslide/bxslide_tab/bxslider_tab.css" rel="stylesheet" />
+<div class="bxslider_tab_wrapper">    
+
+    <div id="bx-pager-tab" class="bx-pager-tab">
+        <li><a data-slide-index="0" href="#none">OUTER</a></li>
+        <li><a data-slide-index="1" href="#none">TOP</a></li>
+        <li><a data-slide-index="2" href="#none">BOTTOM</a></li>
+        <li><a data-slide-index="3" href="#none">SHOES  / BAG</a></li>
+        <li><a data-slide-index="4" href="#none">ACCESSORY</a></li>
+    </div>
+    
+    <ul class="bxslider_tab">
+        <li class="tab_box">               
+            <div class="bxslider_itemlist" module="product_listmain_5">
+                    <!--
+                    $count = 6
+                    -->
+                <ul>
+                    <!--@import(/mosen/bxslide/bxslide_tab/list_box.html)-->
+                </ul>    
+            </div>
+        </li>
+        <li class="tab_box">               
+            <div class="bxslider_itemlist" module="product_listmain_6">
+                    <!--
+                    $count = 6
+                    -->
+                <ul>
+                    <!--@import(/mosen/bxslide/bxslide_tab/list_box.html)-->
+                </ul>      
+            </div>
+        </li>  
+        <li class="tab_box">               
+            <div class="bxslider_itemlist" module="product_listmain_7">
+                    <!--
+                    $count = 6
+                    -->
+                <ul>
+                    <!--@import(/mosen/bxslide/bxslide_tab/list_box.html)-->
+                </ul>    
+            </div>
+        </li>  
+        <li class="tab_box">               
+            <div class="bxslider_itemlist" module="product_listmain_8">
+                    <!--
+                    $count = 6
+                    -->
+                <ul>
+                    <!--@import(/mosen/bxslide/bxslide_tab/list_box.html)-->
+                </ul>    
+            </div>
+        </li>  
+        <li class="tab_box">               
+            <div class="bxslider_itemlist" module="product_listmain_9">
+                    <!--
+                    $count = 6
+                    -->
+                <ul>
+                    <!--@import(/mosen/bxslide/bxslide_tab/list_box.html)-->
+                </ul>    
+            </div>
+        </li>  
+
+    </ul>
+
+</div>
+<script type="text/javascript">
+    $('.bxslider_tab').bxSlider({
+        pagerCustom: '#bx-pager-tab',
+        mode:'fade',
+        auto:true,
+        autoDelay:1000,
+        autoHover:true,
+        moveSlides:1,
+        speed:500,
+        pause:3000,
+        controls:true,
+        adaptiveHeight:false,
+        adaptiveHeightSpeed:250
+    });
+</script>

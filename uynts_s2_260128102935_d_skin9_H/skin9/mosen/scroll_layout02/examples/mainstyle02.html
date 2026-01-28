@@ -1,0 +1,53 @@
+<!--@css(/mosen/scroll_layout02/mainstyle02.css)-->
+
+        
+<!-- 메인 텍스트 내용 검정글씨만 수정해주세요-->
+<div id="section1_title01" class="text">Project by</div>
+<div id="section1_title02" class="text"><strong>MOSEN</strong>_COMPANY</div>
+<div id="section1_title03" class="text">
+    모센디자인은 다양한 프로젝트와 경험을 토대로<br/>
+    소비자가 원하는 UI &amp; UX를 중점에 두고 디자인합니다.<br/>
+    모던하고 감성적인 디자인을 추구하며 고객들의<br/>
+    웹접근성과 감성을 한번에 사로잡아 매출을 극대화 합니다.
+</div>
+
+<div id="section1_title04" class="text"><a href="/product/list.html?cate_no=24"><span class="ease">go store</span></a></div>  
+
+<!--[if IE]>
+<script type="text/javascript">
+var console = { log: function() {} };
+</script>
+<![endif]-->
+
+<script type="text/javascript" src="/mosen/scroll_layout02/vendors/jquery.slimscroll.min.js"></script>
+<script type="text/javascript" src="/mosen/scroll_layout02/jquery.fullPage.js"></script>
+
+<div id="fullpage">
+    <!-- 이미지 사이즈는 가로 2400 * 세로 1200 픽셀로 제작후 올려주세요 -->
+	<div class="section" id="section1" style="background-image:url('/web/season2_skin/skin4/images/mainbn01.jpg');"></div>
+    <div class="section" id="section2" style="background-image:url('/web/season2_skin/skin4/images/mainbn02.jpg');"></div>
+    <div class="section" id="section3" style="background-image:url('/web/season2_skin/skin4/images/mainbn03.jpg');"></div>
+    <div class="section" id="section4" style="background-image:url('/web/season2_skin/skin4/images/mainbn04.jpg');"></div>
+    <div class="section" id="section5" style="background-image:url('/web/season2_skin/skin4/images/mainbn05.jpg');"></div>
+    <div id="bottom_dp" class="section fp-auto-height"><!--@import(/layout/mosen/bottom.html)--></div>        
+    
+</div>
+
+<script type="text/javascript">
+    $('#section1_title01').delay(900).fadeIn(1000);
+    $('#section1_title02').delay(1200).fadeIn(800);
+    $('#section1_title03').delay(1500).fadeIn(800);
+    $('#section1_title04').delay(1800).fadeIn(800);
+</script>
+<script type="text/javascript">
+    $('#fullpage').fullpage({
+        anchors: ['01','02','03','04','05','06'],
+		navigation: true,
+		navigationPosition: 'right',
+		navigationTooltips: [''],
+        fitToSectionDelay: 0,
+        scrollingSpeed: 400,
+	});
+</script>
+
+

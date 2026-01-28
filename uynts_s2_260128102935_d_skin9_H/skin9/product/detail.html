@@ -1,0 +1,893 @@
+<!--@layout(/layout/basic/layout.html)-->
+<div id="detail_wrap">
+<!--
+    $category_page = /product/list.html
+    $project_page = /product/project.html
+    $jointbuy_page = /product/jointbuy.html
+-->
+
+<div module="product_detail">
+    
+    <!--@css(/css/module/product/detail_right.css)-->
+    <!--
+		$coupon_download_page = /coupon/coupon_productdetail.html
+    -->
+
+    <div class="detailArea">
+
+        <div class="imgArea" module="product_image">
+            <!--@js(/js/module/product/product_image.js)-->
+            
+            <!--상세이미지 기본 타입-->
+            <!--@import(/product/imgarea01.html)-->
+
+            <!--상세이미지 슬라이드 타입-->
+            
+            <!--미사용 비활성화
+            <div class="ec-base-button gColumn" module="product_action">
+                <a href="#none" class="btnNormal sizeM" onclick="{$action_recommend}">추천메일 보내기</a>
+                <a href="#none" class="btnNormal sizeM {$request_display|display}" onclick="{$action_request}">상품조르기</a>
+                <a href="/board/inquiry/write.html{$inquiry_param}" class="btnNormal sizeM {$inquiry_display|display}">대량구매문의</a>
+            </div> -->
+        </div>
+        
+        <div class="infoArea">
+            <div class="headingArea">
+                <h2>{$name}</h2>
+                <!--상품요약정보 비활성화 <p class="summary">{$summary_desc}</p> -->
+                
+                <!-- 불필요 <span class="delivery {$delvtype_display|display}">(해외배송 가능상품)</span> -->
+                <span class="icon">{$soldout_icon} {$stock_icon} {$recommend_icon} {$new_icon} {$product_icons} {$pickup_icon} {$benefit_icons}</span>
+                <!-- 공급사 바로가기버튼 영역 -->
+                <div class="supply {$supply_link_display|display}">
+                    <span>{$supply_top_logo}</span>
+                    <a href="#none" onclick="{$supply_go_action}"><img src="{$supply_go_img}" alt="공급사 바로가기" /></a>
+                </div>
+                <!-- //공급사 바로가기버튼 영역 -->
+                
+                <div module="product_detaildesign" class="info_box">
+                    <ul>
+                        <li class="{$item_display|display} {$item_class}">{$item_content}</li>
+                        <li class="{$item_display|display} {$item_class}">{$item_content}</li>
+                    </ul>
+                </div>
+     
+                <div class="likeButton  {$disp_likeprd_class}">
+                    <button type="button" class=""><span class="title">LIKE IT</span>{$disp_likeprd_icon}<i class="fa fa-thumbs-up" aria-hidden="true"></i> <span class="count">{$disp_likeprd_count}</span></button>
+                </div>
+            </div>
+
+            <div module="product_detaildesign" class="info_box">
+                <!--
+                    출력 갯수 지정 변수, 없으면 설정된 전체가 나옵니다.
+                    count = 10
+                -->
+                <table border="0" summary="">
+                    <caption>{$name} 기본 정보</caption>
+                    <tbody>
+                        <tr class="{$item_display|display} {$item_class}">
+                            <th scope="row">{$item_title}</th>
+                            <td>{$item_content}</td>
+                        </tr>
+                        <tr class="{$item_display|display} {$item_class}">
+                            <th scope="row">{$item_title}</th>
+                            <td>{$item_content}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!--상세정보 탭메뉴-->
+            <!--@import(/mosen/tabmenu/index.html)-->
+            
+            <!-- 정기결제 추가 내용-->
+            <div class="regularDelivery {$regular_delivery_display|display}">
+                <div class="head">
+                    <strong class="title">정기배송</strong>
+                    <label class="gLabel">{$regular_deliveryF} 1회구매</label>
+                    <label class="gLabel">{$regular_deliveryT} 정기배송</label>
+                </div>
+                <div class="shippingCycle {$regular_cycle_period|display}" id="{$regular_cycle_period_id}">
+                    <p class="title">배송주기</p>
+                    <div class="button" module="product_regularPeriod">
+                        <label class="gLabel">{$item_form}<span class="txt">{$item_content}</span></label>
+                        <label class="gLabel">{$item_form}<span class="txt">{$item_content}</span></label>
+                    </div>
+                </div>
+            </div>
+            <!-- 정기결제 추가 내용 끝 -->
+            
+            <p class="{$naver_mileage_exception_display|display}"><img src="//img.echosting.cafe24.com/skin/base_ko_KR/product/txt_naver.gif" alt="개인결제창을 통한 결제 시 네이버 마일리지 적립 및 사용이 가능합니다." /></p>
+
+            <dl module="product_quantity" class="ec-base-desc quantity">
+                <dt>수량</dt>
+                <dd>
+                    <div class="ec-base-qty">
+                        {$form.quantity}
+                        <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                        <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                    </div>
+                </dd>
+            </dl>
+
+            <table border="1" summary="" module="product_option">
+                <caption>상품 옵션</caption>
+
+                <tbody>
+                    <tr module="product_addoption">
+                        <th scope="row">{$add_option_name}</th>
+                        <td>
+                            {$form.add_option}
+                            <span class="txtByte" title="현재글자수/최대글자수">(<strong class="length">0</strong>/{$option_maxlength})</span>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody module="product_option">
+                    <tr>
+                        <th scope="row">{$option_name}</th>
+                        <td>{$form.option}<p class="value">{$option_desc}</p></td>
+                    </tr>
+                    <tr module="product_quantity">
+                        <th scope="row">수량</th>
+                        <td>
+                            <div class="ec-base-qty">
+                                {$form.quantity}
+                                <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <tbody>
+                    <tr class="{$option_push_button_display|display}" id="{$option_push_button_id}">
+                        <td colspan="2" class="selectButton"><a href="#none" class="btnSubmit sizeS" onclick="{$action_push_button}">옵션선택</a></td>
+                    </tr>
+                    <tr module="product_fileoption">
+                        <th scope="row">{$file_option_name}</th>
+                        <td class="fileInfo">
+                            {$form.file_option}
+                            <ul class="infoDesc">
+                                <li>- 파일은 최대 5개까지 {$file_option_limit}M 이하로 개별업로드 가능합니다.</li>
+                                <li>- 동일상품이 장바구니에 있을 경우 현재 업로드 되는 파일로 교체됩니다.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="guideArea">
+                <p class="info {$limit_display|display}">(최소주문수량 {$minimum_limit}개 이상<span class="{$maximum_limit_display|display}"> / 최대주문수량 {$maximum_limit}개 이하</span>)</p>
+                <span class="sizeGuide {$size_guide_display|display}"><a href="#none" class="{$size_guide_class}" product_no="{$product_no}" style="display:none;">사이즈 가이드</a></span>
+            </div>
+
+            <div class="productSet" module="product_setproduct">
+                <div class="title">
+                    <h3>세트상품</h3>
+                </div>
+                <ul class="product">
+                    <li>
+                        <div class="information">
+                            <div class="thumbnail"><a href="/product/detail.html?product_no={$product_no}"><img src="{$product_image}" alt="" id="{$image_id}" /></a></div>
+                            <p class="name" title="상품명"><strong><a href="{$link_bind_product_detail}">{$product_name}</a></strong> <span class="{$set_quantity_display|display}">({$set_quantity}개씩 구매되는 상품)</span></p>
+                            <p class="price {$product_price_display|display}" title="판매가"><strong class="{$product_price_del}">{$product_price}{$product_tax_type_text}</strong></p>
+                            <p class="salePrice {$product_sale_price_display|display}" title="할인판매가">{$product_sale_price}</p>
+                            <div class="stock">
+                                <span class="gLabel {$stock_quantity_display|display}"><a href="#none" class="btnNormal" {$bind_stock_quantity}>재고수량보기</a></span>
+                                <span class="{$product_restock_button_display|display}"><a href="#none" class="btnNormal" {$product_restock_link}>재입고 알림 SMS</a></span>
+                            </div>
+                            <button type="button" class="btnInfo eProductDetailInfo" id="eProductDetailInfo_{$product_no}"><span>추가정보</span></button>
+                        </div>
+                        <ul class="option">
+                            <li module="product_addoption">
+                                <strong class="name">{$add_option_name}</strong>
+                                {$form.add_option}
+                                <span class="txtByte" title="현재글자수/최대글자수">(<strong class="length">0</strong>/{$option_maxlength})</span>
+                            </li>
+                            <li module="product_option">
+                                <ul>
+                                    <li>
+                                        <strong class="name">{$option_name}</strong>
+                                        {$form.option}<p class="value">{$option_desc}</p>
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li module="product_noneoption">
+                                <ul>
+                                    <li>
+                                       <strong class="name">상품선택</strong>
+                                        {$form.noneoption}
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="{$add_option_push_button_display|display} selectButton" id="{$add_option_push_button_id}">
+                                <a href="#none" class="btnSubmit sizeS" onclick="{$add_action_push_button}">옵션선택</a>
+                            </li>
+                        </ul>
+                        <div class="guide">
+                            <p class="qty {$product_min_display|display}">(최소주문수량 {$product_min}개 이상 <span class="{$product_max_display|display}">/ 최대주문수량 {$product_max}개 이하</span>)</p>
+                            <!--사이즈 가이드 메뉴에서보이는거 비활성화
+                            <div class="sizeGuide {$size_guide_display|display}">
+                                <a href="#none" class="{$size_guide_class}" product_no="{$product_no}">사이즈 가이드</a>
+                            </div>-->
+                        </div>
+                        <div class="description" id="product_description_{$product_no}"></div>
+                    </li>
+                    <li>
+                        <div class="information">
+                            <div class="thumbnail"><a href="/product/detail.html?product_no={$product_no}"><img src="{$product_image}" alt="" id="{$image_id}" /></a></div>
+                            <p class="name" title="상품명"><strong><a href="{$link_bind_product_detail}">{$product_name}</a></strong> <span class="{$set_quantity_display|display}">({$set_quantity}개씩 구매되는 상품)</span></p>
+                            <p class="price {$product_price_display|display}" title="판매가"><strong class="{$product_price_del}">{$product_price}{$product_tax_type_text}</strong></p>
+                            <p class="salePrice {$product_sale_price_display|display}" title="할인판매가">{$product_sale_price}</p>
+                            <div class="stock">
+                                <span class="gLabel {$stock_quantity_display|display}"><a href="#none" class="btnNormal" {$bind_stock_quantity}>재고수량보기</a></span>
+                                <span class="{$product_restock_button_display|display}"><a href="#none" class="btnNormal" {$product_restock_link}>재입고 알림 SMS</a></span>
+                            </div>
+                            <button type="button" class="btnInfo eProductDetailInfo" id="eProductDetailInfo_{$product_no}"><span>추가정보</span></button>
+                        </div>
+                        <ul class="option">
+                            <li module="product_addoption">
+                                <strong class="name">{$add_option_name}</strong>
+                                {$form.add_option}
+                                <span class="txtByte" title="현재글자수/최대글자수">(<strong class="length">0</strong>/{$option_maxlength})</span>
+                            </li>
+                            <li module="product_option">
+                                <ul>
+                                    <li>
+                                        <strong class="name">{$option_name}</strong>
+                                        {$form.option}<p class="value">{$option_desc}</p>
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li module="product_noneoption">
+                                <ul>
+                                    <li>
+                                        <strong class="name">상품선택</strong>
+                                        {$form.noneoption}
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="{$add_option_push_button_display|display} selectButton" id="{$add_option_push_button_id}">
+                                <a href="#none" class="btnSubmit sizeS" onclick="{$add_action_push_button}">옵션선택</a>
+                            </li>
+                        </ul>
+                        <div class="guide">
+                            <p class="qty {$product_min_display|display}">(최소주문수량 {$product_min}개 이상 <span class="{$product_max_display|display}">/ 최대주문수량 {$product_max}개 이하</span>)</p>
+                            <div class="sizeGuide {$size_guide_display|display}">
+                                <a href="#none" class="{$size_guide_class}" product_no="{$product_no}">사이즈 가이드</a>
+                            </div>
+                        </div>
+                        <div class="description" id="product_description_{$product_no}"></div>
+                    </li>
+                </ul>
+
+                <dl module="product_quantity" class="ec-base-desc quantity">
+                    <dt>수량</dt>
+                    <dd>
+                        <div class="ec-base-qty">
+                            {$form.quantity}
+                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                        </div>
+                    </dd>
+                </dl>
+            </div>
+
+            <div class="productSet additional" module="product_addproduct">
+                <div class="title">
+                    <h3>추가구성상품 <span>추가로 구매를 원하시면 선택하세요.</span></h3>
+                    <a href="#self" class="toggle"><img src="//img.echosting.cafe24.com/skin/base/product/btn_additional_close.gif" alt="추가구성상품 닫기" /></a>
+                </div>
+                <ul class="product">
+                    <li>
+                        <div class="information">
+                            <div class="thumbnail"><a href="{$link_product_detail}"><img src="{$product_image}" alt="" id="{$image_id}" /></a></div>
+                            <p class="name" title="상품명"><strong>{$product_name}</strong></p>
+                            <p class="price {$product_price_display|display}" title="판매가"><strong class="{$product_price_del}">{$product_price}{$product_tax_type_text}</strong></p>
+                            <p class="salePrice {$product_sale_price_display|display}" title="할인판매가">{$product_sale_price}</p>
+                        </div>
+                        <ul class="option">
+                            <li module="product_addoption">
+                                <strong class="name">{$add_option_name}</strong>
+                                {$form.add_option}
+                                <span class="txtByte" title="현재글자수/최대글자수">(<strong class="length">0</strong>/{$option_maxlength})</span>
+                            </li>
+                            <li module="product_option">
+                                <ul>
+                                    <li>
+                                        <strong class="name">{$option_name}</strong>
+                                        {$form.option}<p class="value">{$option_desc}</p>
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li module="product_noneoption">
+                                <ul>
+                                    <li>
+                                        <strong class="name">상품선택</strong>
+                                        {$form.noneoption}
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="{$add_option_push_button_display|display} selectButton" id="{$add_option_push_button_id}">
+                                <a href="#none" class="btnSubmit sizeS" onclick="{$add_action_push_button}">옵션선택</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <div class="information">
+                            <div class="thumbnail"><a href="{$link_product_detail}"><img src="{$product_image}" alt="" id="{$image_id}" /></a></div>
+                            <p class="name" title="상품명"><strong>{$product_name}</strong></p>
+                            <p class="price {$product_price_display|display}" title="판매가"><strong class="{$product_price_del}">{$product_price}{$product_tax_type_text}</strong></p>
+                            <p class="salePrice {$product_sale_price_display|display}" title="할인판매가">{$product_sale_price}</p>
+                        </div>
+                        <ul class="option">
+                            <li module="product_addoption">
+                                <strong class="name">{$add_option_name}</strong>
+                                {$form.add_option}
+                                <span class="txtByte" title="현재글자수/최대글자수">(<strong class="length">0</strong>/{$option_maxlength})</span>
+                            </li>
+                            <li module="product_option">
+                                <ul>
+                                    <li>
+                                        <strong class="name">{$option_name}</strong>
+                                        {$form.option}<p class="value">{$option_desc}</p>
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li module="product_noneoption">
+                                <ul>
+                                    <li>
+                                        <strong class="name">상품선택</strong>
+                                        {$form.noneoption}
+                                    </li>
+                                    <li module="product_quantity">
+                                        <div class="ec-base-qty">
+                                            {$form.quantity}
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_up.gif" id="{$quantity_up_id}" alt="증가" class="up {$quantity_up_class}"></a>
+                                            <a href="javascript:;"><img src="//img.echosting.cafe24.com/skin/base/common/btn_quantity_down.gif" id="{$quantity_down_id}" alt="감소" class="down {$quantity_down_class}"></a>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="{$add_option_push_button_display|display} selectButton" id="{$add_option_push_button_id}">
+                                <a href="#none" class="btnSubmit sizeS" onclick="{$add_action_push_button}">옵션선택</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div id="{$total.total_id}" class="{$total.total_display|display}">
+                <p class="ec-base-help txtWarn txt11 {$single_item_display|display}"> 수량을 선택해주세요.</p>
+                <p class="ec-base-help txtWarn txt11 {$several_item_display|display}"> 위 옵션선택 박스를 선택하시면 아래에 상품이 추가됩니다.</p>
+                <table border="1" summary="">
+                    <caption>상품 목록</caption>
+                    <colgroup>
+                        <col style="width:auto;" />
+                        <col style="width:60px;" />
+                        <col style="width:80px;" />
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th scope="col">상품명</th>
+                            <th scope="col">상품수</th>
+                            <th scope="col">가격</th>
+                        </tr>
+                    </thead>
+                    <tbody class="{$quantity_display|display}">
+                        <tr>
+                            <td>{$name}</td>
+                            <td>
+                                <span class="quantity">
+                                    {$quantity}
+                                    <a href="#none"><img src="//img.echosting.cafe24.com/skin/base_ko_KR/product/btn_count_up.gif" alt="수량증가" class="{$quantity_up_class} up" /></a>
+                                    <a href="#none"><img src="//img.echosting.cafe24.com/skin/base_ko_KR/product/btn_count_down.gif" alt="수량감소" class="{$quantity_down_class} down" /></a>
+                                </span>
+                            </td>
+                            <td class="right"><span class="{$total.quantity_price}">{$product_price}</span> <span class="mileage {$mileage_display|display}">(<img src="{$mileage_mileage_icon}" /> <span class="{$total.mileage_price}">{$mileage_value}</span>)</span></td>
+                        </tr>
+                    </tbody>
+                    <!-- 옵션선택 또는 세트상품 선택시 상품이 추가되는 영역입니다. 삭제 금지 -->
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div id="{$total.total_price_id}" class="totalPrice">
+                <strong>Total</strong> : <span class="{$total.total_cnt}"><strong><em>0</em></strong> (0개)</span>
+            </div>
+            <p class="ec-base-help txt11 {$price_warning_class}">할인가가 적용된 최종 결제예정금액은 주문 시 확인할 수 있습니다.</p>
+ 
+            <div module="product_action">
+                <div class="ec-base-button gColumn">
+                    <a href="#none" class="btnSubmit sizeL {$buy_display|display}" onclick="{$action_buy}">
+                        <span id="{$btn_buy_id}">BUY NOW</span>
+                        <span id="{$btn_reserve_id}" class="{$btn_reserve_class|display}">예약주문</span>
+                        <span id="{$btn_regular_delivery_id}" class="{$btn_regular_delivery|display}">정기배송 신청하기</span>
+                    </a>
+                    <a href="#none" class="btnNormal sizeL {$basket_display|display}" onclick="{$action_basket}">CART</a>
+                    <span class="btnEm sizeL gFlex2 {$soldout_display|display}">SOLD OUT</span>
+                    <a href="#none" onclick="{$action_wishlist}" class="btnNormal sizeL {$wishlist_display|display}">WISH</a>
+                </div>
+
+                <div id="NaverChk_Button"></div>
+                <div id="{$app_payment_button_box_id}"></div>
+                <div module="myshop_asyncbenefit" class="ec-base-box typeMember gMessage">
+                    <p class="message {$display_benefit|display}">저희 쇼핑몰을 이용해 주셔서 감사합니다.</p>
+                    <div class="information {$display_benefit|display}">
+                        <strong class="thumbnail"><img src="{$group_image}" alt="" onerror="this.src='//img.echosting.cafe24.com/skin/base/member/img_member_default.gif';" class="{$group_image_tag_class}" /></strong>
+                        <div class="description">
+                            <p class="member"><strong>{$member_name} 님</strong>은 <em>[{$group_name}]</em> 회원이십니다.</p>
+                            <p class="{$display_no_benefit|display} {$display_no_benefit_class}"><strong>{$dc_pay} {$dc_min_price}</strong> 구매시 <strong>{$dc_price}{$dc_type}</strong>을 {$use_dc} 받으실 수 있습니다. {$dc_max_percent}</p>
+                            <p class="{$display_with_all|display} {$display_with_all_class}"><strong>{$dc_pay} {$dc_min_price_mileage}</strong> 구매시 <strong>{$dc_price_mileage}{$dc_type_mileage}</strong>을 {$use_dc_mileage} 받으실 수 있습니다. {$dc_max_mileage_percent}</p>
+                        </div>
+                    </div>
+                </div>
+                {$common_event_b}
+            </div>
+        </div>
+    </div>
+
+    <!-- 공급사:판매사정보 -->
+    <div class="supplyInfo {$supply_info_display|display}">
+        {$supply_info}
+    </div>
+
+    <div class="eventArea {$common_event_a|display}">
+        <h3><span>이벤트</span></h3>
+        <div class="event">{$common_event_a}</div>
+    </div>
+</div>
+
+<!-- 쿠폰 다운로드 -->
+<div class="ec-product-coupon"></div>
+
+<div module="product_additional">
+    <!--@css(/css/module/product/additional02.css)-->
+    <div id="prdDetail" class="ec-detail-tab">
+        <ul class="menu">
+            <li class="selected"><a href="#prdDetail">상품상세정보</a></li>
+            <li><a href="#prdInfo">구매안내</a></li>
+            <li><a href="#prdReview">상품후기 <span>{$review_count}</span></a></li>
+            <li><a href="#prdQnA">상품문의 <span>{$qna_count}</span></a></li>
+        </ul>
+        <div class="cont">
+            <h3>상품상세정보</h3>
+            {$product_detail}
+        </div>
+    </div>
+    
+    <!-- 관련상품 -->
+    <div id="prdRelated" class="ec-detail-tab">
+        <div class="relation">
+            <div>
+                <h3>해당 상품과 관련된 상품입니다.</h3>
+                <!--@import(/mosen/bxslide/bxslide_slide03/index.html)-->
+            </div>
+        </div>    
+    </div>
+    <!-- //관련상품 -->
+
+    <div id="prdInfo" class="ec-detail-tab">
+        <ul class="menu">
+            <li><a href="#prdDetail">상품상세정보</a></li>
+            <li class="selected"><a href="#prdInfo">구매안내</a></li>
+            <li><a href="#prdReview">상품후기 <span>{$review_count}</span></a></li>
+            <li><a href="#prdQnA">상품문의 <span>{$qna_count}</span></a></li>
+        </ul>
+        <div class="cont">
+            <h3>상품결제정보</h3>
+            {$payment_info}
+        </div>
+        <div class="cont">
+            <h3>배송정보</h3>
+            <ul class="delivery">
+                <li>배송 방법 : {$shipping_method}</li>
+                <li>배송 지역 : {$shipping_area}</li>
+                <li>배송 비용 : {$shipping_fee}</li>
+                <li>배송 기간 : {$shipping_period}</li>
+                <li>배송 안내 : {$shipping_info}</li>
+            </ul>
+        </div>
+        <div class="cont">
+            <h3>교환 및 반품정보</h3>
+            {$exchange_info}
+        </div>
+        <div class="cont">
+            <h3>서비스문의</h3>
+            {$service_info}
+        </div>
+    </div>
+
+    <a name="use_review"></a>
+    <div id="prdReview" class="ec-detail-tab">
+        <ul class="menu">
+            <li><a href="#prdDetail">상품상세정보</a></li>
+            <li><a href="#prdInfo">구매안내</a></li>
+            <li class="selected"><a href="#prdReview">상품후기 <span>{$review_count}</span></a></li>
+            <li><a href="#prdQnA">상품문의 <span>{$qna_count}</span></a></li>
+        </ul>
+
+        <div class="board">
+            <h3>REVIEW</h3>
+            <div module="product_review">
+                <!--@css(/css/module/product/review.css)-->
+                <!--@js(/js/module/product/review.js)-->
+                <!-- $count = 5 -->
+                <p class="noAccess {$deny_display|display}">글읽기 권한이 없습니다.</p>
+                <div class="minor {$adult_display|display}">
+                    <p><span>19세 미만의 미성년자</span>는 출입을 금합니다.</p>
+                    <a class="btnBasic" href="/intro/board.html{$returnParam}">성인인증하기</a>
+                </div>
+                <ul class="board {$list_display|display}">
+                    <li>
+                        <p class="descriptions">
+                            <a href="/product/provider/review_read.xml{$param_read}">
+                                <span class="num">{$no}</span>
+                                <strong class="summary">{$icon_re} {$icon_lock} {$icon_mobile} {$subject} <span class="commentCnt">{$comment_count}</span> {$icon_hit} {$icon_file} {$icon_new}</strong>
+                                <span class="point {$use_point_display|display}"><img src="//img.echosting.cafe24.com/skin/mobile_ko_KR/board/ico_star{$point_count}.png" alt="{$point_count}점" width="50" height="8"></span>
+                                <span class="vote {$vote_display|display}">추천 {$vote}</span>
+                                <span class="hit {$hit_display|display}">조회 {$hit_count}</span>
+                                <span class="date {$date_display|display}" title="작성일">{$write_date}</span>
+                                <span class="id" title="작성자">{$writer}</span>
+                            </a>
+                        </p>
+                    </li>
+                    <li>
+                        <p class="descriptions">
+                            <a href="/product/provider/review_read.xml{$param_read}">
+                                <span class="num">{$no}</span>
+                                <strong class="summary">{$icon_re} {$icon_lock} {$icon_mobile} {$subject} <span class="commentCnt">{$comment_count}</span> {$icon_hit} {$icon_file} {$icon_new}</strong>
+                                <span class="point {$use_point_display|display}"><img src="//img.echosting.cafe24.com/skin/mobile_ko_KR/board/ico_star{$point_count}.png" alt="{$point_count}점" width="50" height="8"></span>
+                                <span class="vote {$vote_display|display}">추천 {$vote}</span>
+                                <span class="hit {$hit_display|display}">조회 {$hit_count}</span>
+                                <span class="date {$date_display|display}" title="작성일">{$write_date}</span>
+                                <span class="id" title="작성자">{$writer}</span>
+                            </a>
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="ec-base-button gColumn">
+                <a href="{$review_write}" class="btnSubmit">후기쓰기</a>
+                <a href="{$review_list}" class="btnEm">모두보기</a>
+            </div>
+            
+            <div module="product_reviewpaging" class="ec-base-paginate typeList">
+                <a href="{$param_before}" class="btnPrev">이전 페이지</a>
+                <ol>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                </ol>
+                <a href="{$param_next}" class="btnNext">다음 페이지</a>
+            </div>
+        </div>    
+    </div>
+
+    <a name="use_qna"></a>
+    <div id="prdQnA" class="ec-detail-tab">
+        <ul class="menu">
+            <li><a href="#prdDetail">상품상세정보</a></li>
+            <li><a href="#prdInfo">구매안내</a></li>
+            <li><a href="#prdReview">상품후기 <span>{$review_count}</span></a></li>
+            <li class="selected"><a href="#prdQnA">상품문의 <span>{$qna_count}</span></a></li>
+        </ul>
+        
+        <div class="board">
+            <h3>Q &amp; A</h3>
+
+            <div module="product_qna">
+                <!--@css(/css/module/product/qna.css)-->
+                <!--@js(/js/module/product/qna.js)-->
+                <!-- $count = 5 -->
+                <p class="noAccess {$deny_display|display}">글읽기 권한이 없습니다.</p>
+
+                <div class="minor {$adult_display|display}">
+                    <p><span>19세 미만의 미성년자</span>는 출입을 금합니다.</p>
+                    <a class="btnBasic" href="/intro/board.html{$returnParam}">성인인증하기</a>
+                </div>
+
+                <ul class="board {$list_display|display}">
+                    <li>
+                        <p class="descriptions">
+                            <a href="/board/product/read.html{$param_read}">
+                                <span class="num">{$no}</span>
+                                <strong class="summary">{$icon_re} {$icon_lock} {$icon_mobile} {$subject} <span class="commentCnt">{$comment_count}</span> {$icon_hit} {$icon_file} {$icon_new}</strong>
+                                <span class="vote {$vote_display|display}">추천 {$vote}</span>
+                                <span class="hit {$hit_display|display}">조회 {$hit_count}</span>
+                                <span class="date {$date_display|display}" title="작성일">{$write_date}</span>
+                                <span class="id" title="작성자">{$writer}</span>
+                            </a>
+                        </p>
+                    </li>
+                    <li>
+                        <p class="descriptions">
+                            <a href="/board/product/read.html{$param_read}">
+                                <span class="num">{$no}</span>
+                                <strong class="summary">{$icon_re} {$icon_lock} {$icon_mobile} {$subject} <span class="commentCnt">{$comment_count}</span> {$icon_hit} {$icon_file} {$icon_new}</strong>
+                                <span class="vote {$vote_display|display}">추천 {$vote}</span>
+                                <span class="hit {$hit_display|display}">조회 {$hit_count}</span>
+                                <span class="date {$date_display|display}" title="작성일">{$write_date}</span>
+                                <span class="id" title="작성자">{$writer}</span>
+                            </a>
+                        </p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="ec-base-button gColumn">
+                <a href="{$qna_write}" class="btnSubmit">문의하기</a>
+                <a href="{$qna_list}" class="btnEm">모두보기</a>
+            </div>
+            
+            <div module="product_qnapaging" class="ec-base-paginate typeList">
+                <a href="{$param_before}" class="btnPrev">이전 페이지</a>
+                <ol>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                    <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+                </ol>
+                <a href="{$param_next}" class="btnNext">다음 페이지</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+<!-- =======================
+     ZOOM: FULL PATCH BLOCK
+     ======================= -->
+<!-- =======================
+     ZOOM: BODY-PORTAL FULL PATCH
+     ======================= -->
+<style>
+/* 헤더는 항상 최상단(사용자 설정 유지) */
+#header{ z-index:100000 !important; }
+
+/* 기본 이미지 스택 정리 */
+.xans-product-detail,
+.xans-product-detail .imgArea,
+.xans-product-detail .imgArea .keyImg,
+.xans-product-detail .imgArea .keyImg .thumbnail,
+.xans-product-detail .imgArea .keyImg .thumbnail img{
+  position:relative !important;
+  z-index:0 !important;
+}
+.xans-product-detail .imgArea .keyImg .thumbnail{ margin:0 !important; padding:0 !important; border:0 !important; }
+.xans-product-detail .imgArea .keyImg .thumbnail *{ margin:0 !important; padding:0 !important; border:0 !important; }
+.xans-product-detail .imgArea .keyImg .thumbnail img{
+  display:block !important; max-width:100% !important; width:100% !important; height:auto !important;
+}
+
+/* 렌즈 */
+#image_zoom_small{
+  position:absolute !important; left:0; top:0; width:140px; height:140px;
+  box-sizing:border-box; border:1px solid rgba(0,0,0,.28); background:rgba(255,255,255,.25);
+  pointer-events:none; display:none; z-index:99980 !important; /* 인포/셀렉트 위 */
+}
+
+/* 패널은 body에 붙는 고정(fixed) + 초고 z-index */
+#zoom_panel{
+  position:fixed !important; left:0; top:0; width:420px; height:420px; overflow:hidden;
+  border:1px solid #eee; background:#fff; display:none; pointer-events:none;
+  z-index:99990 !important;      /* 헤더(100000)보다 살짝 아래, 나머지 전부 위 */
+}
+#zoom_panel .image_zoom_large_relative{ position:relative; width:100%; height:100%; overflow:hidden; }
+#zoom_image{ position:absolute; user-select:none; -webkit-user-drag:none; }
+/* 패널 내부 이미지는 전역 max-width:100% 무력화 */
+#zoom_panel img#zoom_image{ max-width:none !important; width:auto !important; height:auto !important; }
+
+/* 모바일 비활성 */
+@media (max-width:1200px){
+  #image_zoom_small, #zoom_panel{ display:none !important; }
+}
+</style>
+
+<script>
+/* ============================================================
+   FULL JS (BODY PORTAL): 링크 차단 + 줌 로직 + 패널 자동 배치
+   ============================================================ */
+(function(){
+  function ready(fn){ (document.readyState!=='loading') ? fn() : document.addEventListener('DOMContentLoaded', fn); }
+
+  /* zoom2 새창 차단 */
+  function killZoomLinks(root){
+    (root||document).querySelectorAll('.xans-product-detail .imgArea a').forEach(function(a){
+      var href=a.getAttribute('href')||'';
+      if(href.indexOf('image_zoom2')>-1){ a.setAttribute('href','javascript:void(0)'); }
+      a.removeAttribute('onclick'); a.removeAttribute('target'); a.classList.add('no-zoom');
+    });
+  }
+  document.addEventListener('click', function(e){
+    var a=e.target.closest('.xans-product-detail .imgArea a'); if(!a) return;
+    if(a.classList.contains('no-zoom')){ e.preventDefault(); e.stopPropagation(); }
+  }, true);
+
+  ready(function(){
+    var area=document.querySelector('.xans-product-detail .imgArea'); if(!area) return;
+    killZoomLinks();
+    new MutationObserver(function(ms){
+      ms.forEach(function(m){ (m.addedNodes||[]).forEach(function(n){ if(n.nodeType===1) killZoomLinks(n); }); });
+    }).observe(area,{subtree:true,childList:true});
+  });
+
+  /* 메인 줌 */
+  ready(function(){
+    var container=document.querySelector('.xans-product-detail .imgArea .keyImg .thumbnail');
+    var img=container && container.querySelector('img');
+    if(!container || !img) return;
+
+    /* BODY 포털: 패널을 body로 이동 */
+    var panel=document.getElementById('zoom_panel');
+    if(panel){ panel.remove(); }
+    panel=document.createElement('div');
+    panel.id='zoom_panel';
+    panel.setAttribute('aria-hidden','true');
+    panel.innerHTML='<div class="image_zoom_large_relative"><img id="zoom_image" alt="zoom"></div>';
+    document.body.appendChild(panel);
+
+    var zoomImage=panel.querySelector('#zoom_image');
+
+    var lens=document.getElementById('image_zoom_small');
+    if(!lens){
+      lens=document.createElement('div'); lens.id='image_zoom_small'; container.appendChild(lens);
+    }
+
+    /* 유틸 */
+    function whenLoaded(el, cb){ if(el.complete && el.naturalWidth>0){ cb(); } else el.addEventListener('load', cb, {once:true}); }
+    function syncSrc(){
+      var src=img.getAttribute('data-zoom-src') || img.currentSrc || img.src;
+      if(zoomImage.src!==src) zoomImage.src=src;
+    }
+    function clamp(v,min,max){ return v<min?min:(v>max?max:v); }
+
+    var ratioX=1, ratioY=1, lw=140, lh=140, rafId=null;
+
+    function compute(){
+      panel.style.display='block';
+      var tw=img.clientWidth, th=img.clientHeight;
+      var nw=zoomImage.naturalWidth || tw, nh=zoomImage.naturalHeight || th;
+
+      if(nw < tw*1.2){
+        var scale=2.6;
+        nw=Math.round(tw*scale); nh=Math.round(th*scale);
+        zoomImage.style.width=nw+'px'; zoomImage.style.height=nh+'px';
+      }else{
+        zoomImage.style.width=''; zoomImage.style.height='';
+      }
+      ratioX=nw/tw; ratioY=nh/th;
+
+      var pr=panel.getBoundingClientRect();
+      lw=Math.max(60, Math.min(tw, Math.floor(pr.width/ratioX)));
+      lh=Math.max(60, Math.min(th, Math.floor(pr.height/ratioY)));
+      lens.style.width=lw+'px'; lens.style.height=lh+'px';
+
+      panel.style.display='none';
+    }
+
+    function moveCore(e){
+      var imgR=img.getBoundingClientRect(), contR=container.getBoundingClientRect();
+      var cx=e.clientX - imgR.left, cy=e.clientY - imgR.top;
+      var centerX=clamp(cx, lw/2, imgR.width - lw/2);
+      var centerY=clamp(cy, lh/2, imgR.height - lh/2);
+      var left=(imgR.left - contR.left) + (centerX - lw/2);
+      var top =(imgR.top  - contR.top ) + (centerY - lh/2);
+      lens.style.left=Math.round(left)+'px'; lens.style.top=Math.round(top)+'px';
+      zoomImage.style.left=-Math.round((centerX - lw/2)*ratioX)+'px';
+      zoomImage.style.top =-Math.round((centerY - lh/2)*ratioY)+'px';
+    }
+    function move(e){
+      if(rafId) cancelAnimationFrame(rafId);
+      var ev={clientX:e.clientX, clientY:e.clientY};
+      rafId=requestAnimationFrame(function(){ moveCore(ev); });
+    }
+
+    function show(){
+      if(window.matchMedia('(max-width:1200px)').matches) return;
+      syncSrc();
+      whenLoaded(img, function(){
+        whenLoaded(zoomImage, function(){
+          compute();
+          lens.style.display='block';
+          panel.style.display='block';
+          panel.setAttribute('aria-hidden','false');
+          placePanel(); /* 표시 직후 우측 고정 */
+        });
+      });
+    }
+    function hide(){
+      lens.style.display='none';
+      panel.style.display='none';
+      panel.setAttribute('aria-hidden','true');
+    }
+
+    /* 이벤트 */
+    container.addEventListener('mouseenter', show);
+    container.addEventListener('mousemove',  move);
+    container.addEventListener('mouseleave', hide);
+
+    window.addEventListener('resize', function(){ if(panel.style.display==='block'){ compute(); placePanel(); } });
+    window.addEventListener('scroll', function(){ if(panel.style.display==='block'){ placePanel(); } }, {passive:true});
+
+    /* 썸네일 교체 대응 */
+    document.addEventListener('click', function(ev){
+      var th=ev.target.closest('.xans-product-detail .imgArea .listImg img');
+      if(!th) return;
+      setTimeout(function(){
+        var newImg=container.querySelector('img');
+        if(newImg && newImg!==img){
+          img=newImg; syncSrc();
+          whenLoaded(img, function(){ whenLoaded(zoomImage, function(){ compute(); placePanel(); }); });
+        }
+      }, 60);
+    });
+
+    /* 패널 우측 고정(뷰포트 기준) */
+    function placePanel(){
+      if(panel.style.display==='none') return;
+      var r=container.getBoundingClientRect(), gap=24;
+      var x=Math.round(r.right + gap), y=Math.round(r.top);
+      var vw=window.innerWidth, vh=window.innerHeight, pw=panel.offsetWidth||420, ph=panel.offsetHeight||420;
+      if(x + pw > vw - 8) x=Math.max(8, Math.round(r.left - gap - pw));
+      if(y + ph > vh - 8) y=Math.max(8, Math.round(vh - ph - 8));
+      panel.style.left=x+'px'; panel.style.top=y+'px';
+    }
+  });
+})();
+</script>
+
+
+<!--@define(cmc_log)-->

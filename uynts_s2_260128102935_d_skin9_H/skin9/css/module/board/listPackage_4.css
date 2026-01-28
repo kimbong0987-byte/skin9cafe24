@@ -1,0 +1,95 @@
+.banner {text-align:center;margin:0 auto;}
+.banner img {max-width:100%;}
+
+.xans-board-listpackage { background:#fff; }
+
+/* 글쓰기 버튼 */
+.xans-board-listpackage .ec-base-button { padding:0 14px; }
+
+/* 정렬 */
+.xans-board-listpackage .boardSort { padding:0 14px; }
+.xans-board-listpackage .boardSort:after { content:""; display:block; clear:both; }
+.xans-board-listpackage .boardSort span { float:left; width:49%; font-size:13px; }
+.xans-board-listpackage .boardSort span:first-of-type { padding:0 2% 0 0; }
+.xans-board-listpackage .boardSort span select { margin:7px 0; width:100%; }
+
+/* 공지사항 */
+.xans-board-notice { margin:-1px 0 0; font-size:1.2rem; border-top:1px solid #ececec; background:#fff; }
+.xans-board-notice li { overflow:hidden; position:relative; padding:7px 0 7px 0px; min-height:100px; color:#000; border-bottom:1px solid #ececec; background:#f9f9f9;}
+.xans-board-notice .thumb { float:left; }
+.xans-board-notice .thumb img { width:100px; max-height:100px; padding:0 7px; }
+.xans-board-notice .summary {  position:absolute;left:0px;top:50%;margin-top:-13px; padding:0 7px;text-align:right; width:90%;border:0px solid #000;}
+.xans-board-notice .summary a { display:block; color:#333; }
+.xans-board-notice .summary > a > span {   padding:0 6px 0 0; }
+.xans-board-notice .subject {position:absolute;left:140px;top:0; display:block; padding:0px 0 0px;font-size:1.5rem; line-height:1.6em; color:#000; font-weight:bold;  }
+.xans-board-notice span {display:none;margin-top:0px;padding:0px 10px 0 10px !important;font-size:1.5rem;line-height:1.6em;font-weight:300;width:100px;text-align:center;vertical-align:middle;}
+.xans-board-notice span.comment {width:auto;padding:0 0;display:inline-block;}
+
+/* 고정글 */
+.xans-board-fixed { margin:-1px 0 0; font-size:1.2rem; border-top:1px solid #ececec; background:#fff; }
+.xans-board-fixed li { overflow:hidden; position:relative; padding:7px 0 7px 0px; min-height:100px; color:#000; border-bottom:1px solid #ececec; background:#fff;}
+.xans-board-fixed .thumb { float:left; }
+.xans-board-fixed .thumb img { width:100px; max-height:100px; padding:0 7px; }
+.xans-board-fixed .summary {  position:absolute;left:0px;top:50%;margin-top:-13px; padding:0 7px;text-align:right; width:90%;border:0px solid #000;}
+.xans-board-fixed .summary a { display:block; color:#333; }
+.xans-board-fixed .summary > a > span {   padding:0 6px 0 0; }
+.xans-board-fixed .subject {position:absolute;left:140px;top:0; display:block; padding:0px 0 0px;font-size:1.5rem; line-height:1.6em; color:#000; font-weight:bold;  }
+.xans-board-fixed span {display:none;margin-top:0px;padding:0px 10px 0 10px !important;font-size:1.5rem;line-height:1.6em;font-weight:300;width:100px;text-align:center;vertical-align:middle;}
+.xans-board-fixed span.comment {width:auto;padding:0 0;display:inline-block;}
+
+/* 게시글 */
+.xans-board-list { margin:-1px 0 0; font-size:1.2rem; border-top:1px solid #ececec; background:#fff; }
+.xans-board-list li { overflow:hidden; position:relative; padding:7px 0 7px 0px; min-height:50px; color:#000; border-bottom:1px solid #ececec; }
+.xans-board-list .thumb { float:left; }
+.xans-board-list .thumb img { width:50px; max-height:50px; padding:0 7px; }
+.xans-board-list .summary {  position:absolute;left:0px;top:50%;margin-top:-13px; padding:0 7px;text-align:right; width:95%;border:0px solid #000;}
+.xans-board-list .summary a { display:block; color:#333; }
+.xans-board-list .summary > a > span {   padding:0 6px 0 0; }
+.xans-board-list .subject {position:absolute;left:90px;top:0; display:block; padding:0px 0 0px;font-size:1.5rem; line-height:1.6em; color:#000; font-weight:normal;  }
+.xans-board-list span {display:inline-block;margin-top:0px;padding:0px 10px 0 10px !important;font-size:1.5rem;line-height:1.6em;font-weight:300;width:100px;text-align:center;vertical-align:middle;}
+.xans-board-list span.comment {width:auto;padding:0 0;}
+
+
+
+.xans-board-list .comment { color:#508bed; }
+.xans-board-list .point img { width:auto; height:11px; vertical-align:-1px; }
+.xans-board-list .view {position:absolute; right:5px; top:50%; width:30px; height:25px; margin:0px 0 0; transform:translate(0 , -55%);}
+.xans-board-list .view .btnToggle { display:inline-block; width:30px; height:30px; padding:0; margin:0; border:1px solid #ececec; border-radius:3px; background:#fff; }
+.xans-board-list .view .btnToggle img { width:13px; height:8px; padding:11px 8px 11px 8px; }
+
+/* 상품후기 아코디언형 */
+.xans-board-listpackage .contentView { margin:0; padding:14px; min-height:0; background:#f1f1f1; color:#757575; font-size:15px; word-wrap:break-word; }
+.xans-board-listpackage .contentView img { margin:0 0 14px; max-width:100%; }
+
+/* 게시글 없음 */
+.xans-board-empty { padding:28px 0; text-align:center; font-size:1.3rem; border-bottom:1px solid #ececec; background:#fff; }
+
+.xans-board-paging-4.ec-base-paginate.typeList { background:#fff; }
+
+
+@media screen and (max-width: 1024px) {
+    .xans-board-notice li { min-height:60px; }
+    .xans-board-notice .thumb img { width:60px; height:60px;}
+    .xans-board-notice .summary {  position:relative;left:0px;top:0%;margin-top:8px; padding:0 7px;text-align:left; width:auto;border:0px solid #000;}
+    .xans-board-notice .subject {position:relative;left:0px;top:0;   }
+    .xans-board-notice span {display:inline-block;margin-top:0px;padding:0px 10px 0 0px !important;font-size:1.3rem;width:auto;}
+    .xans-board-notice span.comment {width:auto;padding:0 0!important;}
+    
+        
+    .xans-board-fixed li { min-height:60px; }
+    .xans-board-fixed .thumb img { width:60px; height:60px;}
+    .xans-board-fixed .summary {  position:relative;left:0px;top:0%;margin-top:8px; padding:0 7px;text-align:left; width:auto;border:0px solid #000;}
+    .xans-board-fixed .subject {position:relative;left:0px;top:0;   }
+    .xans-board-fixed span {display:inline-block;margin-top:0px;padding:0px 10px 0 0px !important;font-size:1.3rem;width:auto;}
+    .xans-board-fixed span.comment {width:auto;padding:0 0!important;}
+    
+        
+    .xans-board-list li { min-height:60px; }
+    .xans-board-list .thumb img { width:60px; height:60px;}
+    .xans-board-list .summary {  position:relative;left:0px;top:0%;margin-top:8px; padding:0 7px;text-align:left; width:auto;border:0px solid #000;}
+    .xans-board-list .subject {position:relative;left:0px;top:0;   }
+    .xans-board-list span {display:inline-block;margin-top:0px;padding:0px 10px 0 0px !important;font-size:1.3rem;width:auto;}
+    .xans-board-list span.comment {width:auto;padding:0 0!important;}
+    
+    .xans-board-list .view {position:absolute; right:5px; top:50%; width:30px; height:25px; margin:0px 0 0; transform:translate(0 , -55%);}
+}

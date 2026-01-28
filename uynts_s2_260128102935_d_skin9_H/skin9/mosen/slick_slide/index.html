@@ -1,0 +1,60 @@
+<!--@layout(/layout/basic/layout.html)-->
+ 
+  <link rel="stylesheet" type="text/css" href="/mosen/slick_slide/slick/slick.css">
+  <link rel="stylesheet" type="text/css" href="/mosen/slick_slide/slick/slick-theme.cssx">
+ 
+<!--@css(/css/mosen/itemlist_main.css)-->
+<!--@js(/js/mosen/item_rollover.js)-->
+<!-- 일반상품 -->    
+<div module="product_listmain_1" class="itemlist">
+    <h2>러브참 베스트셀러</h2>
+        <!--
+        $count = 12
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+        -->
+    <ul class="prdListx main_best">
+        <li class="item" id="anchorBoxId_{$product_no}">
+            <div class="box">
+                <a href="/product/detail.html{$param}" name="anchorBoxName_{$product_no}"><img src="{$image_medium}" alt="" class="thumb" /></a>
+                <p class="name"><a href="/product/detail.html{$param}">{$product_name}</a></p>
+                <ul module="product_ListItem">
+                    <li class="{$item_display|display}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+                    <li class="{$item_display|display}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+                </ul>
+                <!--p class="prdicon">{$product_icons} {$soldout_icon}</p-->    
+            </div>
+        </li>
+        <li class="item" id="anchorBoxId_{$product_no}">
+            <div class="box">
+                <a href="/product/detail.html{$param}" name="anchorBoxName_{$product_no}"><img src="{$image_medium}" alt="" class="thumb" /></a>
+                <p class="name"><a href="/product/detail.html{$param}">{$product_name}</a></p>
+                <ul module="product_ListItem">
+                    <li class="{$item_display|display}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+                    <li class="{$item_display|display}"><strong class="title {$item_title_display|display}">{$item_title} :</strong> {$item_content}</li>
+                </ul>
+                <!--p class="prdicon">{$product_icons} {$soldout_icon}</p-->     
+            </div>
+        </li>      
+    </ul>
+    <span class="slick-prev"><i class="fas fa-chevron-left"></i></span>
+    <span class="slick-next"><i class="fas fa-chevron-right"></i></span>
+</div>
+
+
+  <script src="/mosen/slick_slide/slick/slick.js" type="text/javascript" charset="utf-8"></script>
+    
+ 
+    <script type="text/javascript">
+     $('.main_best').slick({
+         infinite: true,
+         slidesToShow: 5,
+         slidesToScroll: 1,
+         autoplay: true,
+         autoplaySpeed: 2000,
+         lazyLoad: 'ondemand', // ondemand progressive anticipated
+         nextArrow:$('.slick-next'),
+         prevArrow:$('.slick-prev'),
+     });
+    </script>
+ 

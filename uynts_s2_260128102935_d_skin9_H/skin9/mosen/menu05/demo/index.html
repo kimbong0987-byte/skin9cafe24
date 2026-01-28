@@ -1,0 +1,82 @@
+<!--@layout(/layout/basic/main.html)-->
+
+<script src="/mosen/menu05/src/jquery.cookie.js"></script>
+<script type="text/javascript" src="/mosen/menu05/src/jquery.navgoco.js"></script>
+<link rel="stylesheet" type="text/css" href="/mosen/menu05/src/jquery.navgoco.css" media="screen" />
+
+    
+<ul id="left_menu" class="nav accordion">
+              
+    <li><a href="#/shopinfo/company.html" class="h1">about us</a>
+        <ul class="menu_content category">
+            <li><a href="/mosen/menu05/demo/index.html">sub 01</a></li>
+            <li><a href="/product/list.html">sub 01</a></li>
+        </ul>
+    </li>		
+    
+    <li><a href="#" class="h1">store</a>
+        <!--상단카테고리메뉴 소스-->
+        <ul class="menu_content category"  module="Layout_category">
+            <!--@js(/js/module/layout/mosen_category.js)-->    
+            <!--@import(/layout/basic/catemenu_02.html)-->
+        </ul>    
+    </li>
+                
+    <li><a href="#">board</a>
+        <ul class="menu_content category"  module="Layout_BoardInfo">
+            <!--@import(/layout/basic/bdmenu_02.html)-->       
+        </ul>    
+    </li>
+           
+    <li><a href="/product/list_lookbook2.html?cate_no=43">lookbook</a></li>
+        
+    <li module="Layout_multishopList"><a href="#">language</a>
+        <!--@css(/css/module/layout/multishopList.css)-->
+        <ul class="menu_content category global_btn" module="Layout_multishopListitem">
+            <li class="{$selected_class}"><a href="http://{$shop_domain}/"><img src="http://img.cafe24.com/img/common/global/{$language}_32x24.png" alt=""  /><span class="name">{$locale_language}</span></a></li>
+            <li class="{$selected_class}"><a href="http://{$shop_domain}/"><img src="http://img.cafe24.com/img/common/global/{$language}_32x24.png" alt=""  /><span class="name">{$locale_language}</span></a></li>
+        </ul>    
+    </li>
+                        
+    <!--sns 링크배너-->
+    <div id="snslink"><!--@import(/layout/basic/layout_snslink.html)--></div>
+        
+    <li><a href="#" class="cs_center"><i class="fa fa-angle-right" aria-hidden="true"></i>  cs center</a>
+        <ul class="menu_content cs_box">
+            <li><!--@import(/layout/basic/layout_bottom_call.html)--></li>
+        </ul>    
+    </li>
+
+    <li><a href="#" class="cs_center"><i class="fa fa-angle-right" aria-hidden="true"></i>  bank info</a>
+        <ul class="menu_content cs_box">
+            <li><!--@import(/layout/basic/layout_bottom_bank.html)--></li>
+        </ul>
+    </li>    
+</ul>
+        
+        
+        
+<script type="text/javascript">
+
+	// Initialize navgoco with default options
+	$(".nav").navgoco({
+		caretHtml: '',
+		accordion: true,
+		openClass: 'open',
+		save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 350,
+			easing: 'easeOutBack'
+		}
+
+	});
+
+</script>
+
+        
+      

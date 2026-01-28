@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Tuxedo Menu</title>
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootswatch/3.3.5/cyborg/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.3.0/animate.min.css">
+    <link rel="stylesheet" href="../dist/tuxedo-menu.css">
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class='tuxedo-navbar'>
+    <div class="container">
+        <span class="tuxedo-menu-trigger">&#9776;</span>
+    </div>
+</div>
+
+<a href="https://github.com/beekmanlabs/tuxedo-menu"><img style="position: absolute; top: 0; right: 0; border: 0;" src="https://camo.githubusercontent.com/365986a132ccd6a44c23a9169022c0b5c890c387/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f7265645f6161303030302e706e67" alt="Fork me on GitHub" data-canonical-src="https://s3.amazonaws.com/github/ribbons/forkme_right_red_aa0000.png"></a>
+
+<main class="container">
+    <h1 class="page-header">Tuxedo Menu <small>all by itself</small></h1>
+
+    <div class="row">
+        <div id="menu-container">
+            <nav id="sidebar" class="tuxedo-menu">
+                <ul>
+                    <li>
+                        <h1>Heading 1</h1>
+                    </li>
+                    <li><a href="#">Item 1</a></li>
+                    <li>
+                        <h1>Heading 2</h1>
+                    </li>
+                    <li><a href="#">Item 2</a>
+                        <ul>
+                            <li><a href="#">Item 2.1</a></li>
+                            <li><a href="#">Item 2.2</a>
+                                <ul>
+                                    <li><h1>Heading 2.2.1</h1></li>
+                                    <li><a href="#">Item 2.2.1</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Item 3</a></li>
+                    <li>
+                        <h1>Heading 4</h1>
+                    </li>
+                    <li><a href="#">Item 4</a>
+                        <ul>
+                            <li>
+                                <h1>Heading 4.1</h1>
+                            </li>
+                            <li><a href="#">Item 4.1</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="col-sm-9">
+            <p>
+                This is a demo of <strong>Tuxedo Menu</strong>, a simple jQuery menu plugin.
+            </p>
+            <p>
+                There is also a demo of <a href="with-metis-menu.html">Tuxedo Menu with metisMenu</a>.
+            </p>
+
+            <p>
+                <button class="btn btn-default" id="toggle-is-fixed">
+                    Change menu style to <strong id="menu-style">Sidebar</strong>.
+                </button>
+            </p>
+        </div>
+    </div>
+</main>
+<footer>
+    <div class="container">
+        <p class="text-muted">
+            <a href="https://github.com/beekmanlabs">Beekman Labs </a>2015
+        </p>
+    </div>
+</footer>
+<script src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+<script src="../dist/tuxedo-menu.min.js"></script>
+<script>
+    (function ($) {
+        var isFixed = true;
+        $('#sidebar').tuxedoMenu({isFixed: isFixed});
+        $('#toggle-is-fixed').on('click', function () {
+            $('#sidebar').tuxedoMenu({isFixed: isFixed = !isFixed});
+            $('#menu-container').toggleClass('col-sm-3');
+            $('.tuxedo-menu-trigger').toggleClass('hidden');
+            $('#menu-style').html(isFixed ? 'Sidebar' : 'Drawer');
+        });
+    })(jQuery);
+</script>
+</body>
+</html>
+

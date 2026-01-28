@@ -1,0 +1,61 @@
+.move {transition: 1.9s cubic-bezier(.14,.46,0,1.34);opacity: 0;will-change: transform, top ,opacity;}
+.move.play {transition: 1.9s cubic-bezier(.14,.46,0,1.34);opacity: 1;will-change: transform, top ,opacity;}
+
+/*
+오른쪽으로 50픽셀이동 : transform: translateX(50px);
+왼쪽으로 50픽셀이동 : transform: translateX(-50px);
+아래로 50픽셀이동 : transform: translateY(50px);
+위로 50픽셀 이동 : transform: translateY(-50px);
+transition-delay:0.2s;는 모션이 진행 되기까지의 딜레이시간입니다. 0.5s로 수정시 더 늦게 모션이 시작됩니다.
+*/
+
+/* 1번째 섹션 슬라이드 내용값*/
+.swiper-container.play {transition-delay:0s;} 
+.swipe_text #title01.play {transition-delay:0.2s;transform: translateX(-60px);} 
+.swipe_text #title02.play {transition-delay:0.3s;transform: translateX(60px);}
+.swipe_text #title03.play {transition-delay:0.4s;transform: translateY(-60px);} 
+.swipe_text #title04.play {transition-delay:0.5s;transform: translateY(-60px);}
+.swipe_text #title05 {transition-delay:0.6s;}
+
+/* 2번째 섹션 1번째 배너 내용값*/
+#style02_2 #section2_wrap_01 #title01 {transition-delay:0.2s;} 
+#style02_2 #section2_wrap_01 #title01:hover img {transform: scale(1.1);}
+#style02_2 #section2_wrap_01 #title01.play {transform: translateX(50px);} 
+#style02_2 #section2_wrap_01 #title02 h3.play {transition-delay:0.4s;transform: translateX(-50px);}
+#style02_2 #section2_wrap_01 #title02 p.play {transition-delay:0.5s;transform: translateX(-50px);}
+#style02_2 #section2_wrap_01 #title02 .view.play {transition-delay:0.6s;transform: translateX(-50px);}
+
+/* 2번째 섹션 2번째 배너내용값*/
+#style02_2 #section2_wrap_02 #title01 {transition-delay:0.2s;} 
+#style02_2 #section2_wrap_02 #title01:hover img {transform: scale(1.1);}
+#style02_2 #section2_wrap_02 #title01.play {transform: translateX(-50px);} 
+#style02_2 #section2_wrap_02 #title02 h3.play {transition-delay:0.4s;transform: translateX(50px);}
+#style02_2 #section2_wrap_02 #title02 p.play {transition-delay:0.5s;transform: translateX(50px);}
+#style02_2 #section2_wrap_02 #title02 .view.play {transition-delay:0.6s;transform: translateX(50px);}
+
+/* 3번째 섹션 내용값*/
+#style02_3 .ec-base-product h2.play {transition-delay:0s;transform: translateX(-50px);}
+#style02_3 .ec-base-product .line.play {transition-delay:0.1s;transform: translateX(-50px);}
+#style02_3 .ec-base-product .info.play {transition-delay:0.2s;transform: translateX(50px);}
+#style02_3 .ec-base-product .thumbnail.play {transition-delay:0.3s;transform: translateY(-50px);}
+
+/* 4번째 섹션 내용값*/
+#style02_4 h2.play {transition-delay:0.2s;transform: translateX(-50px);}
+#style02_4 .line.play {transition-delay:0.3s;transform: translateX(-50px);}
+#style02_4 .info.play {transition-delay:0.4s;transform: translateX(50px);}
+#style02_4 .black_btn.play {transition-delay:0.5s;transform: translateX(-50px);}
+#style02_4 .section_img a:hover img {transform: scale(1.1);}
+#style02_4 .section_img a:first-child.play {transition-delay:0.6s;transform: translateY(-50px);} 
+#style02_4 .section_img a:last-child.play {transition-delay:0.8s;transform: translateY(-50px);} 
+
+/* 5번째 섹션 내용값*/
+#style02_5 .ec-base-product h2.play {transition-delay:0.2s;transform: translateX(-50px);}
+#style02_5 .ec-base-product .line.play {transition-delay:0.3s;transform: translateX(-50px);}
+#style02_5 .ec-base-product .info.play {transition-delay:0.4s;transform: translateX(50px);}
+#style02_5 .ec-base-product .thumbnail.play {transition-delay:0.5s;transform: translateY(-50px);}
+
+/* 6번째 섹션 내용값*/
+#style02_6 h2.play {transition-delay:0s;transform: translateX(-50px);}
+#style02_6 .line.play {transition-delay:0.1s;transform: translateX(-50px);}
+#style02_6 .info.play {transition-delay:0.2s;transform: translateX(50px);}
+ 

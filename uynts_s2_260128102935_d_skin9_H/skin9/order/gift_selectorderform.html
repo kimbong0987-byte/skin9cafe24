@@ -1,0 +1,66 @@
+<div module="gift_selectorderform">
+    <div class="ec-base-fold theme1 selected eToggle">
+        <div class="title">
+            <h2>Quà Tặng Miễn Phí</h2>
+        </div>
+        <div class="contents prdArea">
+            <div class="orderArea gifts">
+                <div class="ec-base-prdInfo">
+                    <span class="{$display_orderform_choice|display}">{$product_choice}</span>
+                    <div class="prdBox">
+                        <div class="thumbnail"><img class="image {$giftImage_class}" src="{$gift_image}" alt="" width="71" height="71" /></div>
+                        <div class="description">
+                            <strong class="prdName {$giftName_class}"><a href="#none">{$product_name}</a></strong>
+                            <ul class="info">
+                                <li class="price {$display_orderform_point|display}"><strong>{$gift_price} điểm</strong></li>
+                                <li>{$option1}</li>
+                                <li>{$option2}</li>
+                                <li>
+                                    <span class="ec-base-qty {$display_orderform_quantity_td|display}">
+                                        <button type="button" onclick="{$action_change_amount_down}"><img src="//img.echosting.cafe24.com/skin/mobile/common/ico_quantity_down.jpg" class="down" alt="down" width="33" height="29" /></button>
+                                        {$product_amount}
+                                        <button type="button" onclick="{$action_change_amount_up}"><img src="//img.echosting.cafe24.com/skin/mobile/common/ico_quantity_up.jpg" class="up" alt="up" width="33" height="29" /></button>
+                                    </span>
+                                    <span class="{$display_orderform_offer_auto_quantity_td|display}">
+                                        Số Lượng : {$offer_auto_quantity}
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="ec-base-prdInfo">
+                    <span class="{$display_orderform_choice|display}">{$product_choice}</span>
+                    <div class="prdBox">
+                        <div class="thumbnail"><img class="image {$giftImage_class}" src="{$gift_image}" alt="" width="71" height="71" /></div>
+                        <div class="description">
+                            <strong class="prdName {$giftName_class}"><a href="#none">{$product_name}</a></strong>
+                            <ul class="info">
+                                <li class="price {$display_orderform_point|display}"><strong>{$gift_price} điểm</strong></li>
+                                <li>{$option1}</li>
+                                <li>{$option2}</li>
+                                <li>
+                                    <span class="ec-base-qty {$display_orderform_quantity_td|display}">
+                                        <button type="button" onclick="{$action_change_amount_down}"><img src="//img.echosting.cafe24.com/skin/mobile/common/ico_quantity_down.jpg" class="down" alt="down" width="33" height="29" /></button>
+                                        {$product_amount}
+                                        <button type="button" onclick="{$action_change_amount_up}"><img src="//img.echosting.cafe24.com/skin/mobile/common/ico_quantity_up.jpg" class="up" alt="up" width="33" height="29" /></button>
+                                    </span>
+                                    <span class="{$display_orderform_offer_auto_quantity_td|display}">
+                                        Số Lượng : {$offer_auto_quantity}
+                                    </span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="prdFoot" module="gift_point">
+                        <div class="gRight">
+                            <span class="point">Tổng điểm khả dụng {$total_point} điểm</span>
+                            <span class="point">- Điểm khả dụng {$use_point} điểm</span>
+                            <span class="point total">= Số điểm còn lại : <strong class="txtEm">{$able_point}</strong> điểm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

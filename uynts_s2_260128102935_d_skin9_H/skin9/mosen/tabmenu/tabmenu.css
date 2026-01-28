@@ -1,0 +1,143 @@
+.tab_warp {width:100%;margin:0px auto 0;}
+ul.mosen_tabs {margin:0 auto;font-size:0;line-height:0;text-align:left;border-bottom:1px solid #333;height:41px;min-width:300px;}
+ul.mosen_tabs li {display:inline-block;padding:0 20px;font-size:1.45rem;letter-spacing:0px;line-height:40px;border:1px solid #eee;background:#fff;border-left:0;border-bottom:0px solid #333; color:#333;cursor:pointer;box-sizing:border-box;
+    transition-property: background-color;
+    transition-duration:0.5s;
+    transition-timing-function: ease;
+}
+ul.mosen_tabs li:first-child {border-left:1px solid #eee;}
+ul.mosen_tabs li.active {color:#333;background: #fff;border:1px solid #333;font-weight:700;border-bottom:1px solid #fff; }
+
+.mosen_tab_container {background: #FFFFFF;}
+.mosen_tab_content {display: none;padding:15px 0 30px;word-break:keep-all;}
+.mosen_tab_content .tab_info_box table { border-top:0px solid #eee;margin:0px 0 0px;}
+.mosen_tab_content .tab_info_box th { width:115px; padding:0px 0px; text-align:left; vertical-align:top; }
+.mosen_tab_content .tab_info_box th span {color:#333 !important;font-weight:300; !important; font-size:1.45rem !important;text-transform:uppercase;}
+.mosen_tab_content .tab_info_box td { padding:0px 0; vertical-align:middle; }
+.mosen_tab_content .tab_info_box td span {color:#000 !important;font-weight:300; !important; font-size:1rem;line-height:1.6rem;!important;}
+.mosen_tab_content p {font-size:1.45rem;line-height:1.6em;color:#333;font-weight:300 !important;}
+.mosen_tab_content .tab_info_box .simple_desc_css {display:block;}
+.product-simple-desc {  font-size: 1.45rem;  line-height: 1.7;  color: #333;  margin: 12px 0 20px;  font-weight: 300;}
+@media (max-width: 1024px) {  .product-simple-desc {    font-size: 1.2rem;  }}
+.mosen_tab_content .tab_info_box .quantity_css,
+.mosen_tab_content .tab_info_box .summary_desc_css,
+.mosen_tab_content .tab_info_box .prd_price_sale_css,
+.mosen_tab_content .tab_info_box .product_custom_css,
+.mosen_tab_content .tab_info_box .product_price_css {display:none;}
+
+/* --- 아코디언 전환용: 기존 탭은 숨김 --- */
+.tab_warp ul.mosen_tabs { display:none !important; }
+
+/* 컨테이너 기본 */
+.mosen_tab_container { background:#fff; }
+
+/* 아코디언 제목줄 */
+.mosen-acc-title {
+  position: relative;
+  width:100%;
+  padding:16px 0;
+  font-size:1.45rem;
+  line-height:1.6em;
+  font-weight:700;
+  color:#111;
+  cursor:pointer;
+  border-top:1px solid #e5e5e5;
+  border-bottom:1px solid #e5e5e5;
+  user-select:none;
+}
+
+/* 오른쪽 펼침 아이콘(➕/➖) */
+.mosen-acc-title::after {
+  content:"+";
+  position:absolute;
+  right:0;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:1.6rem;
+}
+
+/* 열렸을 때 스타일 */
+.mosen-acc-title.is-open {
+  border-bottom:2px solid #111; /* 필요하면 색을 바꿔줘 */
+}
+.mosen-acc-title.is-open::after { content:"−"; }
+
+/* 패널(본문) */
+.mosen-acc-panel {
+  display:none;
+  padding:15px 0 30px;
+  word-break:keep-all;
+}
+
+/* 기존 .mosen_tab_content 안의 표/문단 스타일은 유지 */
+.mosen_tab_content { padding:0; display:block; } /* 내부 컨텐츠는 패널에서 제어 */
+.mosen_tab_content .tab_info_box table { margin:0; }
+
+/* 반응형 */
+@media (max-width:1024px){
+  .mosen-acc-title { font-size:1.2rem; padding:14px 0; }
+  .mosen-acc-title::after { font-size:1.4rem; }
+}
+/* 사이즈가이드 인라인 표시용 */
+.mosen-sizeguide-wrap {padding: 10px 0 20px;}
+.mosen-sizeguide-iframe {width:100%; min-height:600px; border:0;}
+/* 가이드 레이어를 원래 위치에서 숨겨야 하면 (옵션) */
+.mosen-hide {display:none !important;}
+
+
+
+
+
+
+
+@media screen and (min-width: 1280px) {
+    
+}
+
+@media screen and (max-width: 1024px) {
+    ul.mosen_tabs {}
+    ul.mosen_tabs li {padding:0 18px;font-size:1.2rem;}
+    .mosen_tab_content .tab_info_box th span {font-size:1.2rem !important;}
+    .mosen_tab_content .tab_info_box td span {font-size:1.2rem !important;}
+    .mosen_tab_content p {font-size:1.2rem;}
+    
+    .mosen_tab_content .tab_info_box .summary_desc_css,
+    .mosen_tab_content .tab_info_box .prd_price_sale_css,
+    .mosen_tab_content .tab_info_box .product_custom_css,
+    .mosen_tab_content .tab_info_box .product_price_css {display:none;}
+
+
+
+}
+/* 탭1(PRODUCT INFO)에서 '간략설명'만 표시 */
+#mosen_tab1 .tab_info_box caption { display:none !important; }
+
+/* 기본: 모든 행 숨김 */
+#mosen_tab1 .tab_info_box table > tbody > tr {
+  display: none !important;
+}
+
+/* 카페24가 뿌리는 간략설명 행만 표시 (★ 핵심: tr.simple_desc_css) */
+#mosen_tab1 .tab_info_box table > tbody > tr.simple_desc_css {
+  display: table-row !important;
+}
+
+/* 간략설명 행에서 th는 숨기고, td만 풀폭으로 */
+#mosen_tab1 .tab_info_box tr.simple_desc_css th { display:none !important; }
+#mosen_tab1 .tab_info_box tr.simple_desc_css td {
+  display:block;
+  padding:0;          /* 필요 시 12px 0로 조절 */
+  margin:0;
+  border:0 !important;
+  font-size:1.45rem;
+  line-height:1.7;
+  color:#333;
+  font-weight:300;
+  white-space:normal;
+}
+
+/* 모바일 폰트 사이즈 */
+@media (max-width:1024px){
+  #mosen_tab1 .tab_info_box tr.simple_desc_css td { font-size:1.2rem; }
+}
+

@@ -1,0 +1,42 @@
+ 
+<link href="/mosen/bxslide/bxslide_slide03/bxslider_slide03.css" rel="stylesheet" />
+<div class="bxslider_slide03_wrapper" module="product_relation">   
+    <!--
+        $count = 12
+    -->
+    <ul class="bxslider_slide03" module="product_relationlist">
+        <li>
+            <a href="{$link_product_detail}"><img src="{$img_small}" alt="{$seo_alt_tag}" class="thumb" /></a>           
+            <div class="box">
+                <p class="name"><a href="{$link_product_detail}">{$name}</a></p>
+                <p class="price {$product_sale_strike}">{$disp_product_price}{$product_tax_type_text}</p>            
+                <p class="salePrice {$sale_price_display|display}">{$disp_sale_price}</p>
+            </div>
+        </li>
+        <li>
+            <a href="{$link_product_detail}"><img src="{$img_small}" alt="{$seo_alt_tag}" class="thumb" /></a>        
+            <div class="box">
+                <p class="name"><a href="{$link_product_detail}">{$name}</a></p>
+                <p class="price {$product_sale_strike}">{$disp_product_price}{$product_tax_type_text}</p>            
+                <p class="salePrice {$sale_price_display|display}">{$disp_sale_price}</p>
+            </div>
+        </li>
+    </ul>
+</div>
+<script type="text/javascript">
+    $('.bxslider_slide03').bxSlider({
+        mode: 'horizontal',
+        adaptiveHeight:true,
+        auto:true,
+        autoDelay:10,
+        autoHover:true,
+        slideMargin:10,
+        slideWidth:240,
+        moveSlides:1,
+        minSlides:1,
+        maxSlides: 12,
+        pause:5000,
+        controls:true,
+});
+    </script>
+

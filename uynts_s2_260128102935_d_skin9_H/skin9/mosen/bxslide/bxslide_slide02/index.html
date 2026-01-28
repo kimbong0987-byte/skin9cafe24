@@ -1,0 +1,40 @@
+<!--상품분류 추천상품-->
+<link href="/mosen/bxslide/bxslide_slide02/bxslider_slide02.css" rel="stylesheet" />
+<div class="bxslider_slide02_wrapper" module="product_listrecommend">   
+    <!--    
+       $count = 8
+     -->
+        
+    <ul class="bxslider_slide02">
+        <li class="fade_item">
+            <span class="besticon">BEST</span>
+            <a href="/product/detail.html{$param}"><img src="{$image_medium}" class="thumb" alt=""/>
+                <div class="item_fadebox" id="anchorBoxId_{$product_no}"><!--@import(/mosen/bxslide/bxslide_tab/list.html)--></div>
+                <div class="item_fadebox_bg"></div>
+            </a>    
+        </li>
+        <li class="fade_item">
+            <span class="besticon">BEST</span>
+            <a href="/product/detail.html{$param}"><img src="{$image_medium}" class="thumb" alt=""/>
+                <div class="item_fadebox" id="anchorBoxId_{$product_no}"><!--@import(/mosen/bxslide/bxslide_tab/list.html)--></div>
+                <div class="item_fadebox_bg"></div>
+            </a>    
+        </li>
+    </ul>
+</div>
+<script type="text/javascript">
+    $('.bxslider_slide02').bxSlider({
+        mode: 'horizontal',
+        auto:false,
+        autoDelay:10,
+        autoHover:true,
+        minSlides:1,
+        maxSlides: 6,
+        moveSlides:1,
+        slideWidth:170,
+        slideMargin:10,
+        pause:5000,
+        controls:true,
+});
+    </script>
+

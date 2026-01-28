@@ -1,0 +1,5 @@
+.search_header { position:fixed;right:50px;top:50px;width:230px;height:40px;z-index:9999999;margin:5px;display:none;}
+.search_header fieldset {}
+.search_header #keyword  {box-sizing:content-box;width:150px; height:20px; padding:10px 20px; border:0; line-height:20px !important; font-size:1.6rem; color:#fff;background:rgba(0,0,0,1);border-radius:20px 0px 0 20px ;}
+.search_header fieldset a {width:40px;padding:11px 0;line-height:18px;font-size:1.8rem;text-align:center;background:rgba(0,0,0,1);margin:0px;vertical-align:middle;color:#fff;float:right;border-radius:0px 20px 20px 0px ;}
+.search_header .close_btn {position:absolute;left:0px;top:-20px;font-size:1.4rem;}

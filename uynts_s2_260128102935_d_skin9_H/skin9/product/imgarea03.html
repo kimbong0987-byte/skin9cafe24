@@ -1,0 +1,27 @@
+<!--@css(/css/mosen/imgarea03.css)-->
+
+<!--상품상세이미지 슬라이드-->
+<div class="bxslider_slide04_wrapper" module="product_addimage" >   
+    <ul class="bxslider_slide04" >
+        <li>{$add_img}</li>
+        <li>{$add_img}</li>
+    </ul>
+</div>
+<script type="text/javascript">
+    $('.bxslider_slide04').bxSlider({
+        mode: 'horizontal',
+        adaptiveHeight:false,
+        auto:true,
+        autoDelay:10,
+        autoHover:true,
+        minSlides:1,
+        maxSlides: 1,
+        slideMargin:0,
+        moveSlides:1,
+        pause:7000,
+        controls:true,
+});
+    </script>
+
+
+

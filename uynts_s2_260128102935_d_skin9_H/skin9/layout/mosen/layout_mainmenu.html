@@ -1,0 +1,105 @@
+
+    <!--어바웃메뉴-->
+    <li class="cate_menu"><a href="/company/about.html">ABOUT</a>
+       <!--비활성화<ul class="category">
+            <!--@import(/layout/mosen/menu_about.html)-->
+        <!--</ul>-->
+    </li>		
+
+    <!--스토어메뉴-->
+    <li class="cate_menu"><a href="/product/list.html?cate_no=42">SHOP</a>
+        <ul class="category"  module="Layout_category">
+            <!--@js(/js/module/layout/mosen_category.js)-->
+            <!--@import(/layout/mosen/menu_store.html)-->
+        </ul>    
+    </li>
+
+
+
+    <!--룩북메뉴-->
+    <li class="cate_menu"><a href="/product/list.html?cate_no=43">COLLECTION</a>
+        <ul class="category">
+            <!--@import(/layout/mosen/menu_lookbook.html)-->
+        </ul>    
+    </li>
+
+   
+                
+    <!--커뮤니티메뉴 명진추가-->
+    <li class="cate_menu"><a href="/lookbook/list_basic.html?cate_no=53">JOURNAL</a>
+       </li>
+           
+      <!--커뮤니티메뉴
+    <li class="cate_menu"><a href="#">JOURNAL</a>
+        <ul class="category"  module="Layout_BoardInfo">
+            <!--@import(/layout/mosen/menu_community.html)-->       
+       <!-- </ul>    
+    </li>-->
+ 
+<script>
+$(document).ready(function() {
+    // 모바일(1024px 이하)에서만 링크 이동 방지
+    if (window.innerWidth <= 1024) {
+        // 하위 메뉴(ul)가 있는 메뉴의 링크를 무력화해서 페이지 이동을 막음
+        $('.cate_menu:has(ul) > a').attr('href', 'javascript:void(0);').css('cursor', 'pointer');
+    }
+});
+</script>
+
+<style>
+/* 1. 모바일에서만 작동 */
+@media screen and (max-width: 1024px) {
+
+    /* 2. 부모 메뉴(SHOP 등) 구조 설정 */
+    .cate_menu {
+        position: relative !important;
+        display: block !important;
+    }
+
+    /* 3. 평소에는 서브메뉴를 꽉 숨겨둠 */
+    .cate_menu ul.category,
+    .cate_menu .sub-category {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        overflow: hidden !important;
+    }
+
+    /* 4. [핵심] 메뉴를 터치(active)하거나 유지(hover)할 때 강제로 노출 */
+    .cate_menu:active ul.category,
+    .cate_menu:hover ul.category,
+    .cate_menu:focus-within ul.category {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        height: auto !important;
+        position: relative !important;
+        background: #ffffff !important; /* 배경색 흰색 */
+        z-index: 999999 !important;
+    }
+
+    /* 5. 내부 리스트(All, New 등) 공간 및 글자 보이게 설정 */
+    .cate_menu ul.category li {
+        display: block !important;
+        width: 100% !important;
+        padding: 10px 0 !important; /* 위아래 간격 */
+        font-size: 15px !important;
+        line-height: 1.4 !important;
+        border-bottom: none !important;
+        box-sizing: border-box !important;
+    }
+
+    .cate_menu ul.category li a {
+        display: block !important;
+        color: #000 !important; /* 글자색 검정 */
+        font-size: 15px !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        white-space: normal !important; /* 줄바꿈 허용 */
+        word-break: break-all !important;
+        padding-left: 5px !important; /* 왼쪽 여백 */
+        width: 100% !important;
+    }
+}
+</style>

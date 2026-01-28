@@ -1,0 +1,19 @@
+/*해당 부분은 수정이 가능하신 분 아니시면 그대로 유지해주세요 */
+.move {transition: 1.9s cubic-bezier(.14,.46,0,1.34);opacity: 0;will-change: transform, top ,opacity;}
+.move.play {transition: 1.9s cubic-bezier(.14,.46,0,1.34);opacity: 1;will-change: transform, top ,opacity;}
+
+/*
+오른쪽으로 50픽셀이동 : transform: translateX(50px);
+왼쪽으로 50픽셀이동 : transform: translateX(-50px);
+아래로 50픽셀이동 : transform: translateY(50px);
+위로 50픽셀 이동 : transform: translateY(-50px);
+transition-delay:0.2s;는 모션이 진행 되기까지의 딜레이시간입니다. 0.5s로 수정시 더 늦게 모션이 시작됩니다.
+*/
+
+/* location 모션 내용값*/
+#location_wrap #location_img.play {transition-delay:0s;} 
+#location_wrap .location_right #location_title01.play {transition-delay:0.2s;transform: translateX(-5%);} 
+#location_wrap .location_right #location_title02.play {transition-delay:0.3s;transform: translateX(-5%);}
+#location_wrap .location_right #location_title03.play {transition-delay:0.4s;transform: translateX(-5%);} 
+#location_wrap .location_right #location_info.play {transition-delay:0.5s;transform: translateX(-5%);}
+#location_wrap .location_right #location_map.play {transition-delay:0.6s;transform: translateX(-5%);}

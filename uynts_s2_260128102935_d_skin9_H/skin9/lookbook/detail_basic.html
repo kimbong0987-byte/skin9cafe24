@@ -1,0 +1,56 @@
+<!--@layout(/layout/basic/layout.html)-->
+<style>
+    #fullpage {text-align:center;margin-bottom:100px;}
+    #fullpage img {max-width:100%;}    
+</style>
+
+<div id="fullpage" module="product_additional" style="margin-top:30px;">
+    {$product_detail}
+</div>
+<!-- 관련상품 -->
+<div module="product_relation" id="prdRelated">
+    <!--@css(/css/module/product/relation02.css)-->
+        <div class="relation">
+            <div module="product_relation">
+                <!--상품분류 추천상품-->
+<link href="/mosen/bxslide/bxslide_slide03/bxslider_slide03.css" rel="stylesheet" />
+<div class="bxslider_slide03_wrapper" module="product_relationlist" >   
+    <!--    
+       $count = 12
+     -->
+    <ul class="bxslider_slide03" >
+        <li >
+            <a href="/lookbook/detail_basic.html{$param}"><img src="{$img_medium}" alt="" class="thumb" /></a>                
+            <div class="box">
+                <p class="name"><a href="/lookbook/detail_basic.html{$param}">{$name}</a></p>
+            </div>
+        </li>
+        <li >
+            <a href="/lookbook/detail_basic.html{$param}"><img src="{$img_medium}" alt="" class="thumb" /></a>                
+            <div class="box">
+                <p class="name"><a href="/lookbook/detail_basic.html{$param}">{$name}</a></p>
+            </div>
+        </li>
+    </ul>
+</div>
+<script type="text/javascript">
+    $('.bxslider_slide03').bxSlider({
+        mode: 'horizontal',
+        adaptiveHeight:true,
+        auto:false,
+        autoDelay:10,
+        autoHover:true,
+        minSlides:1,
+        maxSlides: 5,
+        slideMargin:10,
+        slideWidth:200,
+        moveSlides:1,
+        pause:5000,
+        controls:true,
+});
+    </script>
+
+
+            </div>
+        </div>
+    </div><!-- //관련상품 -->

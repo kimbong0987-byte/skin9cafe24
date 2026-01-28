@@ -1,0 +1,157 @@
+/* 기본 상품 분류 그리드 grid */
+.ec-base-product ul.grid1 > li { width:98%; }
+.ec-base-product ul.grid2 > li { width:48%; }
+.ec-base-product ul.grid3 > li { width:31.33%; }
+.ec-base-product ul.grid4 > li { width:23%; }
+.ec-base-product ul.grid5 > li { width:18%; }
+.ec-base-product ul.grid3 > li .color { max-width:230px; }
+.ec-base-product ul.grid4 > li .color { max-width:190px; }
+.ec-base-product ul.grid5 > li .color { max-width:130px; }
+
+/* 룩북 목록 그리드 grid */
+.ec-base-lookbook ul.grid1 { margin:0 auto !important;max-width:1000px;}
+.ec-base-lookbook ul.grid1 > li { width:98%;  }
+.ec-base-lookbook ul.grid2 > li { width:48%; }
+.ec-base-lookbook ul.grid3 > li { width:31.33%; }
+.ec-base-lookbook ul.grid4 > li { width:23%; }
+.ec-base-lookbook ul.grid5 > li { width:18%; }
+.ec-base-lookbook ul.grid3 > li .color { max-width:230px; }
+.ec-base-lookbook ul.grid4 > li .color { max-width:190px; }
+.ec-base-lookbook ul.grid5 > li .color { max-width:130px; }
+
+/* 포트폴리오 목록 그리드 grid */
+.ec-base-portfolio ul.grid1 { margin:0 auto !important;max-width:1000px;}
+.ec-base-portfolio ul.grid1 > li { width:98%;  }
+.ec-base-portfolio ul.grid2 > li { width:48%; }
+.ec-base-portfolio ul.grid3 > li { width:31.33%; }
+.ec-base-portfolio ul.grid4 > li { width:23%; }
+.ec-base-portfolio ul.grid5 > li { width:18%; }
+.ec-base-portfolio ul.grid3 > li .color { max-width:230px; }
+.ec-base-portfolio ul.grid4 > li .color { max-width:190px; }
+.ec-base-portfolio ul.grid5 > li .color { max-width:130px; }
+
+
+/* 브라우져 가로 1680픽셀 이하일경우 반응*/
+@media screen and (max-width: 1680px) {
+    .ec-base-product ul.grid1 > li { width:98%; }
+    .ec-base-product ul.grid2 > li { width:48%; }
+    .ec-base-product ul.grid3 > li { width:31.333%; }
+    .ec-base-product ul.grid4 > li { width:31.333%; }
+    .ec-base-product ul.grid5 > li { width:23%; }
+    
+    .ec-base-lookbook ul.grid1 > li { width:98%; }
+    .ec-base-lookbook ul.grid2 > li { width:48%; }
+    .ec-base-lookbook ul.grid3 > li { width:31.333%; }
+    .ec-base-lookbook ul.grid4 > li { width:31.333%; }
+    .ec-base-lookbook ul.grid5 > li { width:23%; }
+    
+    .ec-base-portfolio ul.grid1 > li { width:98%; }
+    .ec-base-portfolio ul.grid2 > li { width:48%; }
+    .ec-base-portfolio ul.grid3 > li { width:31.333%; }
+    .ec-base-portfolio ul.grid4 > li { width:31.333%; }
+    .ec-base-portfolio ul.grid5 > li { width:23%; }
+}
+
+/* 브라우져 가로 1440픽셀 이하일경우 반응
+@media screen and (max-width: 1440px) {
+    .ec-base-product ul.grid1 > li { width:98%; }
+    .ec-base-product ul.grid2 > li { width:48%; }
+    .ec-base-product ul.grid3 > li { width:31.333%; }
+    .ec-base-product ul.grid4 > li { width:31.333%; }
+    .ec-base-product ul.grid5 > li { width:31.333%; }
+    
+    .ec-base-lookbook ul.grid1 > li { width:98%; }
+    .ec-base-lookbook ul.grid2 > li { width:48%; }
+    .ec-base-lookbook ul.grid3 > li { width:31.333%; }
+    .ec-base-lookbook ul.grid4 > li { width:31.333%; }
+    .ec-base-lookbook ul.grid5 > li { width:31.333%; }
+    
+    .ec-base-portfolio ul.grid1 > li { width:98%; }
+    .ec-base-portfolio ul.grid2 > li { width:48%; }
+    .ec-base-portfolio ul.grid3 > li { width:31.333%; }
+    .ec-base-portfolio ul.grid4 > li { width:31.333%; }
+    .ec-base-portfolio ul.grid5 > li { width:31.333%; }
+}
+*/
+/* 브라우져 가로 1280픽셀 이하일경우 반응*/
+@media screen and (max-width: 1280px) {
+    .ec-base-product ul.grid1 > li { width:98%; }
+    .ec-base-product ul.grid2 > li { width:48%; }
+    .ec-base-product ul.grid3 > li { width:48%; }
+    .ec-base-product ul.grid4 > li { width:48%; }
+    .ec-base-product ul.grid5 > li { width:48%; }
+    
+    .ec-base-lookbook ul.grid1 > li { width:98%; }
+    .ec-base-lookbook ul.grid2 > li { width:48%; }
+    .ec-base-lookbook ul.grid3 > li { width:48%; }
+    .ec-base-lookbook ul.grid4 > li { width:48%; }
+    .ec-base-lookbook ul.grid5 > li { width:48%; }
+    
+    .ec-base-portfolio ul.grid1 > li { width:98%; }
+    .ec-base-portfolio ul.grid2 > li { width:48%; }
+    .ec-base-portfolio ul.grid3 > li { width:48%; }
+    .ec-base-portfolio ul.grid4 > li { width:48%; }
+    .ec-base-portfolio ul.grid5 > li { width:48%; }
+}
+/* 브라우져 가로 1024픽셀 이하일경우 반응*/
+@media screen and (max-width: 1024px) {
+    .ec-base-product ul.grid1 > li { width:98%; }
+    .ec-base-product ul.grid2 > li { width:48%; }
+    .ec-base-product ul.grid3 > li { width:48%; }
+    .ec-base-product ul.grid4 > li { width:31.333%; }
+    .ec-base-product ul.grid5 > li { width:31.333%; }
+    
+    .ec-base-lookbook ul.grid1 > li { width:98%; }
+    .ec-base-lookbook ul.grid2 > li { width:48%; }
+    .ec-base-lookbook ul.grid3 > li { width:48%; }
+    .ec-base-lookbook ul.grid4 > li { width:31.333%; }
+    .ec-base-lookbook ul.grid5 > li { width:31.333%; }
+    
+    .ec-base-portfolio ul.grid1 > li { width:98%; }
+    .ec-base-portfolio ul.grid2 > li { width:48%; }
+    .ec-base-portfolio ul.grid3 > li { width:48%; }
+    .ec-base-portfolio ul.grid4 > li { width:31.333%; }
+    .ec-base-portfolio ul.grid5 > li { width:31.333%; }
+}
+/* 브라우져 가로 720픽셀 이하일경우 반응*/
+@media screen and (max-width: 720px) {
+    .ec-base-product ul.grid1 > li { width:98%; }
+    .ec-base-product ul.grid2 > li { width:48%; }
+    .ec-base-product ul.grid3 > li { width:48%; }
+    .ec-base-product ul.grid4 > li { width:48%; }
+    .ec-base-product ul.grid5 > li { width:48%; }
+    
+    .ec-base-lookbook ul.grid1 > li { width:98%; }
+    .ec-base-lookbook ul.grid2 > li { width:48%; }
+    .ec-base-lookbook ul.grid3 > li { width:48%; }
+    .ec-base-lookbook ul.grid4 > li { width:48%; }
+    .ec-base-lookbook ul.grid5 > li { width:48%; }
+    
+    .ec-base-portfolio ul.grid1 > li { width:98%; }
+    .ec-base-portfolio ul.grid2 > li { width:48%; }
+    .ec-base-portfolio ul.grid3 > li { width:48%; }
+    .ec-base-portfolio ul.grid4 > li { width:48%; }
+    .ec-base-portfolio ul.grid5 > li { width:48%; }
+}
+/* 브라우져 가로 480픽셀 이하일경우 반응*/
+@media screen and (max-width: 480px) {
+    .ec-base-product ul.grid1 > li { width:98%; }
+    .ec-base-product ul.grid2 > li { width:48%; }
+    .ec-base-product ul.grid3 > li { width:48%; }
+    .ec-base-product ul.grid4 > li { width:48%; }
+    .ec-base-product ul.grid5 > li { width:48%; }
+    
+    .ec-base-lookbook ul.grid1 > li { width:98%; }
+    .ec-base-lookbook ul.grid2 > li { width:48%; }
+    .ec-base-lookbook ul.grid3 > li { width:48%; }
+    .ec-base-lookbook ul.grid4 > li { width:48%; }
+    .ec-base-lookbook ul.grid5 > li { width:48%; }
+    
+    .ec-base-portfolio ul.grid1 > li { width:98%; }
+    .ec-base-portfolio ul.grid2 > li { width:48%; }
+    .ec-base-portfolio ul.grid3 > li { width:48%; }
+    .ec-base-portfolio ul.grid4 > li { width:48%; }
+    .ec-base-portfolio ul.grid5 > li { width:48%; }
+}
+
+

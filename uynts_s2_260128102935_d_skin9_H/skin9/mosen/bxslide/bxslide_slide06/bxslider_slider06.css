@@ -1,0 +1,26 @@
+.bxslider_slide06_wrapper {	position: relative;	margin: 0 auto 0px;	padding: 0;	*zoom: 1;width:540px;padding:0px 0;height:245px;background:#fff;}
+.bxslider_slide06_wrapper .bx-wrapper  {margin:0px auto; }
+.bxslider_slide06_wrapper .bx-wrapper .bxslider_slide06 li { position:relative;}
+
+
+/* PAGER */
+.bxslider_slide06_wrapper .bx-wrapper .bx-pager {	display:none;text-align: center;	font-size: .85em;	font-family: Arial;	font-weight: bold;	color: #666;	padding-top: 20px;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-pager .bx-pager-item,
+.bxslider_slide06_wrapper .bx-wrapper .bx-controls-auto .bx-controls-auto-item {	display: inline-block;	*zoom: 1;	*display: inline;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-pager.bx-default-pager a {	background: #eee;	text-indent: -9999px;	display: block;	width: 8px;	height: 8px;	margin: 0 5px;	outline: 0;	-moz-border-radius: 4px;	-webkit-border-radius: 4px;	border-radius: 4px;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-pager.bx-default-pager a:hover {}
+.bxslider_slide06_wrapper .bx-wrapper .bx-pager.bx-default-pager a.active {	background: #aaa;width:20px;}
+
+/* DIRECTION CONTROLS (NEXT / PREV) */
+.bxslider_slide06_wrapper .bx-wrapper .bx-prev {	opacity:0;left: 50%;margin-left:-200px;	background: url(images/controls.png) no-repeat 0 -32px;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-next {	opacity:0;right: 50%;margin-right:-200px;	background: url(images/controls.png) no-repeat -43px -32px;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-prev:hover {	opacity:1;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-next:hover {	opacity:1;}
+.bxslider_slide06_wrapper .bx-wrapper:hover .bx-prev {display:block;opacity:0.9;margin-left:-250px;-webkit-transition: all 0.5s ease;-moz-transition: all 0.5s ease;-ms-transition: all 0.5s ease;-o-transition: all 0.5s ease;transition: all 0.5s ease;}
+.bxslider_slide06_wrapper .bx-wrapper:hover .bx-next {display:block;opacity:0.9;margin-right:-250px;-webkit-transition: all 0.5s ease;-moz-transition: all 0.5s ease;-ms-transition: all 0.5s ease;-o-transition: all 0.5s ease;transition: all 0.5s ease;}
+
+.bxslider_slide06_wrapper .bx-wrapper .bx-controls-direction a {	position: absolute;	top: 50%;	margin-top: -16px;	outline: 0;	width: 32px;	height: 32px;	text-indent: -9999px;	z-index: 9999;}
+.bxslider_slide06_wrapper .bx-wrapper .bx-controls-direction a.disabled {	display: none;}
+
+
+

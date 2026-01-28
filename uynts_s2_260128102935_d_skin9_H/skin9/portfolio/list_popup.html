@@ -1,0 +1,113 @@
+<!--@layout(/layout/basic/layout.html)-->
+
+<div module="Product_menupackage">
+    <!--@css(/css/module/product/menuPackage.css)-->
+    <div id="titleArea" module="product_headcategory">
+        <h2>{$title_text_or_image}</h2>
+        <span module="Layout_MobileAction">
+            <a href="#none" onclick="{$go_back}"><img src="//img.echosting.cafe24.com/skin/mobile_ko_KR/layout/btn_back.gif" width="33" alt="뒤로가기"></a>
+        </span>
+        <div class="funcArea">
+            <span class="likeButton {$disp_likecate_class}"><button type="button">{$disp_likecate_icon}<strong>{$disp_likecate_count}</strong></button></span>
+        </div>
+    </div>
+
+    <ul class="menuCategory portfolio">
+        <li module="product_displaycategory" style="display:{$display};" class="{$selected}">
+            <a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="count {$product_count_display|display}">({$product_count})</span></a>
+            <ul module="product_children">
+                <li class="{$selected}">
+                    <a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="{$product_count_display|display}">({$product_count})</span></a>
+                    <div class="button">
+                        {$children_icon}
+                        <ul module="product_children" class="subCategory">
+                            <li class="{$selected}"><a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="{$product_count_display|display}">({$product_count})</span></a></li>
+                            <li class="{$selected}"><a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="{$product_count_display|display}">({$product_count})</span></a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="{$selected}">
+                    <a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="{$product_count_display|display}">({$product_count})</span></a>
+                    <div class="button">
+                        {$children_icon}
+                        <ul module="product_children" class="subCategory">
+                            <li class="{$selected}"><a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="{$product_count_display|display}">({$product_count})</span></a></li>
+                            <li class="{$selected}"><a href="/portfolio/list_popup.html?{$param_cate_no}">{$category_name} <span class="{$product_count_display|display}">({$product_count})</span></a></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+
+<!--@css(/css/mosen/portfolio_list_popup.css)-->
+ 
+<link rel="stylesheet" type="text/css" href="/mosen/gridload/css/component.css" />
+<script src="/mosen/gridload/js/modernizr.custom.js"></script>
+
+<div module="product_listnormal" class="ec-base-portfolio">
+    <!--
+        $count = 300
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+    -->
+    <ul class="grid effect-2 prdList grid3" id="grid">
+        <li>
+            <a class="thumbnail"  href="/portfolio/detail_popup.html{$param}" rel="modal:open">
+                <div class="prdImg"><img src="{$image_medium}" id="{$image_medium_id}" alt="{$seo_alt_tag}" /></div>
+                <div class="black_bg"></div>
+                <div class="description">
+                    <p class="name">{$product_name}</p>
+                    <hr/>
+                    <p class="summary">{$summary_desc}</p>
+                </div>    
+            </a>
+        </li>
+        <li>
+            <a class="thumbnail"  href="/portfolio/detail_popup.html{$param}" rel="modal:open">
+                <div class="prdImg"><img src="{$image_medium}" id="{$image_medium_id}" alt="{$seo_alt_tag}" /></div>
+                <div class="black_bg"></div>
+                <div class="description">
+                    <p class="name">{$product_name}</p>
+                    <hr/>
+                    <p class="summary">{$summary_desc}</p>
+                </div>    
+            </a>
+        </li>
+    </ul>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+<script src="/mosen/modal_pop/jquery.modal.js" type="text/javascript" charset="utf-8"></script>
+<link rel="stylesheet" href="/mosen/modal_pop/jquery.modal.css" type="text/css" media="screen" />
+<script src="/mosen/modal_pop/highlight/highlight.pack.js" type="text/javascript" charset="utf-8"></script>
+<style type="text/css">
+    body > .modal {
+      display: none;
+    }
+    .modal a.close-modal[class*="icon-"] {
+        top: -10px;
+        right: -10px;
+        width: 20px;
+        height: 20px;
+        color: #fff;
+        line-height: 1.25;
+        text-align: center;
+        text-decoration: none;
+        text-indent: 0;
+        background: #fff;
+    }
+</style>
+
+<script src="/mosen/gridload/js/masonry.pkgd.min.js"></script>
+<script src="/mosen/gridload/js/imagesloaded.js"></script>
+<script src="/mosen/gridload/js/classie.js"></script>
+<script src="/mosen/gridload/js/AnimOnScroll.js"></script>
+<script>
+    new AnimOnScroll( document.getElementById( 'grid' ), {
+        minDuration : 0.4,
+        maxDuration : 0.7,
+        viewportFactor : 0.2
+    } );
+</script>

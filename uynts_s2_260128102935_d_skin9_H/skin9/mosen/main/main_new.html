@@ -1,0 +1,60 @@
+<link rel="stylesheet" type="text/css" href="/mosen/slick_slide/slick/slick.css">
+<!--@js(/js/mosen/item_rollover.js)-->
+<div module="product_listmain_1" class="ec-base-product mainbest-wrap">
+    <h2 class="move">NEW ARRIVALS</h2>
+
+    <ul class="prdList main_best">
+        <li class="item" id="anchorBoxId_{$product_no}">
+            <!--@import(/product/like_button.html)-->
+            <div class="thumbnail move">
+                <div class="prdImg">
+                    <a href="{$link_product_detail}" name="anchorBoxName_{$product_no}">
+                        <img src="{$image_medium}" id="{$image_medium_id}" alt="{$seo_alt_tag}" />
+                        <img src="{$image_tiny}"   id="{$image_medium_id}" alt="{$seo_alt_tag}" class="toggle_img" />
+                        <span module="product_Imagestyle">
+                          <span class="prdIcon {$icon_class_name}" style="background-image:url('{$icon_url}');"></span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="description">
+                <span class="chk"><input type="checkbox" class="{$product_compare_class} {$product_compare_display|display}" /></span>
+                <p class="name {$product_name_display|display}"><a href="{$link_product_detail}">{$product_name}</a></p>
+                <p class="custom {$product_custom|display}"><strike>{$disp_product_custom}</strike></p>
+                <p class="price {$product_price_display|display} {$product_sale_strike}">{$disp_product_price}<span class="{$product_price_ref_display|display}">{$txt_product_price_ref}</span></p>
+                <p class="price sale {$product_sale_visible}">{$prd_price_sale}</p>
+                <p class="summary">{$summary_desc}</p>
+                <p class="simple">{$simple_desc}</p>
+                <div class="promotion">{$soldout_icon} {$stock_icon} {$recommend_icon} {$new_icon} {$product_icons} {$pickup_icon} {$benefit_icons}</div>
+            </div>
+        </li>
+ <li class="item" id="anchorBoxId_{$product_no}">
+            <!--@import(/product/like_button.html)-->
+            <div class="thumbnail move">
+                <div class="prdImg">
+                    <a href="{$link_product_detail}" name="anchorBoxName_{$product_no}">
+                        <img src="{$image_medium}" id="{$image_medium_id}" alt="{$seo_alt_tag}" />
+                        <img src="{$image_tiny}"   id="{$image_medium_id}" alt="{$seo_alt_tag}" class="toggle_img" />
+                        <span module="product_Imagestyle">
+                          <span class="prdIcon {$icon_class_name}" style="background-image:url('{$icon_url}');"></span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="description">
+                <span class="chk"><input type="checkbox" class="{$product_compare_class} {$product_compare_display|display}" /></span>
+                <p class="name {$product_name_display|display}"><a href="{$link_product_detail}">{$product_name}</a></p>
+                <p class="custom {$product_custom|display}"><strike>{$disp_product_custom}</strike></p>
+                <p class="price {$product_price_display|display} {$product_sale_strike}">{$disp_product_price}<span class="{$product_price_ref_display|display}">{$txt_product_price_ref}</span></p>
+                <p class="price sale {$product_sale_visible}">{$prd_price_sale}</p>
+                <p class="summary">{$summary_desc}</p>
+                <p class="simple">{$simple_desc}</p>
+                <div class="promotion">{$soldout_icon} {$stock_icon} {$recommend_icon} {$new_icon} {$product_icons} {$pickup_icon} {$benefit_icons}</div>
+            </div>
+        </li>
+        <!-- 두번째 li 동일 구조 (생략) -->
+    </ul>
+
+    <span class="slick-prev"><i class="fas fa-chevron-left"></i></span>
+    <span class="slick-next"><i class="fas fa-chevron-right"></i></span>
+</div>

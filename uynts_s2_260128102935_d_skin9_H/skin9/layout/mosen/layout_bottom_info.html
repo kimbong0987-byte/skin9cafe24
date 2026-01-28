@@ -1,0 +1,30 @@
+<table>
+    <tr>
+        <th>COMPANY</th><td>{$company_name}</td>
+    </tr>
+    <tr>
+        <th>OWNER</th><td>{$president_name}</td>
+    </tr>
+    <tr class="{$cpo_email|display} cpo">
+        <th>C.P.O</th><td>{$cpo_name}<!--a href="mailto:{$cpo_email}">({$cpo_email})</a--></td>
+    </tr>
+    <tr>
+        <th>E-mail</th><td><a href="mailto:{$cpo_email}">{$cpo_email}</a></td>
+    </tr>
+    <tr>
+        <th>TEL</th><td>{$phone}  <span class="time">{$runtime}</span></td>
+    </tr>
+    <!--tr>
+        <th>FAX</th><td>{$fax}</td>
+    </tr-->
+    <tr class="mallorder">
+        <th>ORDER LICENSE</th><td>{$network_regno} {$biz_no_link}</td>
+    </tr>
+    <tr class="business">  
+        <th>BUSINESS LICENSE</th><td>{$company_regno}</td>
+    </tr>
+    <tr>
+        <th>ADDRESS</th><td>{$mall_zipcode} {$mall_addr1} {$mall_addr2}</td>
+    </tr>
+</table>
+

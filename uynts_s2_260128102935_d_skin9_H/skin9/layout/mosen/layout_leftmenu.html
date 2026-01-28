@@ -1,0 +1,53 @@
+<script src="/mosen/menu05/src/jquery.cookie.js"></script>
+<script type="text/javascript" src="/mosen/menu05/src/jquery.navgoco.js"></script>
+
+
+<ul id="left_menu" class="nav accordion">
+    
+    <!--메인로고메뉴-->
+    <li class="logo "><!--@import(/layout/mosen/layout_logo.html)--></li>   
+    
+    <!--로그인메뉴-->
+    <li class="login_menu" module="Layout_statelogoff"><a href="/member/login.html">Login</a> / <a href="/member/agreement.html">Join</a></li>     
+    <li class="login_menu" module="Layout_stateLogon"><a href="{$action_logout}">Logout</a> / <a href="/member/modify.html">Myinfo</a></li>
+    <li class="login_menu"><a href="/myshop/index.html">Mypage</a> / <a href="/order/basket.html" module="Layout_orderBasketcount">Cart <span>({$basket_count})</span></a></li> 
+
+    <!--메인메뉴-->
+    <!--@import(/layout/mosen/layout_mainmenu.html)-->
+    
+    <!--글로벌메뉴 (멀티쇼핑몰적용시 자동 온/오프됨)-->
+    <li module="Layout_multishopListitem" style="margin-top:20px;" class="cate_menu"><a href="#" class="small_menu"><i class="fa fa-angle-right" aria-hidden="true"></i> BY LANGUAGE</a>
+        <ul class="global_btn">
+            <li class="{$selected_class}"><a href="//{$shop_domain}/"><img src="//img.cafe24.com/img/common/global/{$language}_32x24.png" alt="" class="ease"  /><span class="name">{$locale_language}</span></a></li>
+            <li class="{$selected_class}"><a href="//{$shop_domain}/"><img src="//img.cafe24.com/img/common/global/{$language}_32x24.png" alt="" class="ease"  /><span class="name">{$locale_language}</span></a></li>
+        </ul>
+    </li>
+        
+    <!--sns 링크배너-->
+    <div id="snslink"><!--@import(/layout/mosen/layout_snslink.html)--></div>
+</ul>
+        
+        
+        
+
+<script type="text/javascript">
+
+	// Initialize navgoco with default options
+	$(".nav").navgoco({
+		caretHtml: '',
+		accordion: true,
+		openClass: 'open',
+        save: true,
+		cookie: {
+			name: 'navgoco',
+			expires: false,
+			path: '/'
+		},
+		slide: {
+			duration: 650,
+			easing: 'easeOutBack'
+		}
+
+	});
+
+</script>

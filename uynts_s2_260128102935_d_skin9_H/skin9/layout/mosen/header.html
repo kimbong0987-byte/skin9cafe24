@@ -1,0 +1,59 @@
+<header id="header">
+    <div class="header">
+        <div id="logo"><!--@import(/layout/mosen/layout_logo.html)--></div>
+                
+        <div class="login_menu">
+            <!--글로벌메뉴 (멀티쇼핑몰적용시 자동 온/오프됨)-->
+            <li module="Layout_multishopListitem" class="language"><a href="#" class="small_menu">BY LANGUAGE <i class="fa fa-angle-down" aria-hidden="true"></i></a>
+                <ul class="category global_btn">
+                    <li class="{$selected_class}"><a href="//{$shop_domain}/"><img src="//img.cafe24.com/img/common/global/{$language}_32x24.png" alt="" class="ease"  /><span class="name">{$locale_language}</span></a></li>
+                    <li class="{$selected_class}"><a href="//{$shop_domain}/"><img src="//img.cafe24.com/img/common/global/{$language}_32x24.png" alt="" class="ease"  /><span class="name">{$locale_language}</span></a></li>
+                </ul>
+            </li>
+            <!--아이콘버전 <li class="member"><a href="#none"><img src="/web/season2_skin/skin4/images/member_icon_b.svg"></a>     -->         
+                 <li module="Layout_statelogoff"><a href="/member/login.html">Login</a>   
+                 <li module="Layout_stateLogon"><a href="{$action_logout}">Logout</a></li>    
+                <!-- 메뉴 마우스 오버 비활성화<ul class="category">
+                    <li module="Layout_statelogoff"><a href="/member/login.html">로그인</a></li>     
+                    <li module="Layout_statelogoff"><a href="/member/agreement.html">회원가입</a></li>     
+                    <li module="Layout_stateLogon"><a href="{$action_logout}">로그아웃</a></li>
+                    <li module="Layout_stateLogon"><a href="/member/modify.html">정보수정</a></li>
+                    <li><a href="/order/basket.html" module="Layout_orderBasketcount">장바구니 <span>({$basket_count})</span></a></li> 
+                    
+                </ul> -->
+          <li><a href="/myshop/index.html">Mypage</a></li>      
+            </li>
+           <!--아이콘버전 <li class="basket"><a href="/order/basket.html" module="Layout_orderBasketcount"><img src="/web/season2_skin/skin4/images/basket_icon_b.svg"><span>{$basket_count}</span></a></li>-->
+            <li class="basket"><a href="/order/basket.html" module="Layout_orderBasketcount">Cart<span>{$basket_count}</span></a></li>
+            <!--아이콘버전<li class="search"><a href="/product/search.html"><img src="/web/season2_skin/skin4/images/search_icon_b.svg"></a></li>-->
+            <li class="search"><a href="/product/search.html">Search</a></li>
+            <li class="all_menu"><a href="#none" class="tuxedo-menu-trigger"><img src="/web/season2_skin/skin4/images/category_icon_b.svg"></a></li>
+        </div>
+        
+        <div class="main_menu">
+            <!--@import(/layout/mosen/layout_mainmenu.html)-->
+        </div>
+ 
+        <!--sns 링크배너-->
+        <div id="snslink" class="pc_mode"><!--@import(/layout/mosen/layout_snslink.html)--></div>
+    </div>                 
+</header>
+
+<!-- 전체메뉴 배경-->
+<div class="tuxedo_bg"></div>
+ 
+<!--오른쪽 상단 검색창-->
+<div class="search_header" module="Layout_SearchHeader" >
+    <!--@css(/css/module/layout/searchHeader.css)-->
+    <!--
+			    $product_page=/product/detail.html
+			    $category_page=/product/list.html
+    -->
+    <fieldset>{$form.keyword}<a href="#none" onclick="{$action_search_submit}" ><i class="fa fa-search" aria-hidden="true"></i></a></fieldset>
+    <span class="close_btn"><a href="#none"><i class="fa fa-times" aria-hidden="true"></i></a></span>    
+</div>
+<!--우측햄버거메뉴-->
+<!--@import(/layout/mosen/layout_all_menu.html)-->
+
+
+

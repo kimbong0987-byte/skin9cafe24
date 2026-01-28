@@ -1,0 +1,40 @@
+/*섹션별 버튼*/
+.text .btn_text {min-width:180px;line-height:2em;font-size:1.6rem;padding:7px 2%;letter-spacing:1px;display:inline-block;font-weight:900;text-align:center;border-radius:24px;
+    -webkit-transition:0.5s;
+    -ms-transition:0.5s;
+    -o-transition:0.5s;
+    transition:0.5s;
+}
+
+/*섹션별 작은 버튼*/
+.text .btn_text_small {min-width:120px;line-height:2em;font-size:1.3rem;padding:2px 2%;letter-spacing:1px;display:inline-block;font-weight:700;text-align:center;border-radius:19px;
+    -webkit-transition:0.5s;
+    -ms-transition:0.5s;
+    -o-transition:0.5s;
+    transition:0.5s;
+}
+
+/*화이트 버튼*/
+.white_btn span {border:2px solid #fff;background:rgba(255,255,255,0.7);color:#000;}
+.white_btn span:hover {border:2px solid #000;background:rgba(0,0,0,1);color:#fff;}
+
+/*블랙 버튼*/
+.black_btn span {border:2px solid #000;background:rgba(0,0,0,1);color:#fff;}
+.black_btn span:hover {border:2px solid #fff;background:rgba(255,255,255,1);color:#000;}
+
+/*그레이 버튼*/
+.gray_btn span {border:2px solid #eee;background:rgba(238,238,238,0.7);color:#000;}
+.gray_btn span:hover {border:2px solid #000;background:rgba(0,0,0,1);color:#fff;}
+
+/*Brown 버튼*/
+.brown_btn span {border:2px solid #d0a381;background:#d0a381;color:#fff;}
+.brown_btn span:hover {border:2px solid #fff;background:rgba(255,255,255,1);color:#000;}
+
+ 
+/* 브라우져 가로 1024픽셀 이하일경우 반응*/
+@media screen and (max-width: 1024px) {
+    .text .btn_text {min-width:140px;line-height:26px;font-size:1.4rem;padding:5px;letter-spacing:1px;display:inline-block;font-weight:900;text-align:center;border-radius:20px;}
+    .text .btn_text_small {min-width:120px;line-height:26px;font-size:1.2rem;padding:5px;letter-spacing:1px;display:inline-block;font-weight:700;text-align:center;border-radius:20px;}
+}
+
+

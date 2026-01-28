@@ -1,0 +1,8 @@
+.xans-board-movement { background:#fff; padding:0 0 14px;margin-bottom:50px; }
+.xans-board-movement .boardMovement { overflow:hidden; margin:0; font-size:1.5rem; line-height:1.5em; font-weight:300;border-top:1px solid #ececec; border-bottom:1px solid #ececec; }
+.xans-board-movement li.prev { margin-bottom:-1px; border-bottom:1px solid #ececec; }
+.xans-board-movement li { overflow:hidden; padding:6px 0 6px 60px; height:30px; }
+.xans-board-movement strong,
+.xans-board-movement a { float:left; position:relative; height:30px; line-height:30px; }
+.xans-board-movement strong { left:-60px; margin-right:-60px; width:40px; padding:0 10px; color:#000; font-weight:normal; }
+.xans-board-movement a { width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }

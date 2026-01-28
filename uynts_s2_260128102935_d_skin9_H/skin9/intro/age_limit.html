@@ -1,0 +1,18 @@
+<!--@layout(/layout/basic/intro.html)-->
+<div module="Intro_Agelimit" class="intro">
+    <!--@css(/css/module/intro/ageLimit.css)-->
+    <div class="ageIcon">{$age_limit}+</div>
+    <div class="ageDetail">
+        <ul class="info">
+            <li>Trang web chứa các nội dung người lớn không phù hợp với người dưới {$age_limit}.</li>
+            <li><strong>Bạn có chắc chắn bạn trên {$age_limit}?</strong></li>
+        </ul>
+        <div class="ec-base-button gFull">
+            <a href="#none" class="btnSubmit" onclick="{$action_agree}">Đúng, Tôi trên {$age_limit}.</a>
+            <a href="#none" class="btnEm" onclick="{$action_disagree}">Không, Tôi không trên {$age_limit}.</a>
+        </div>
+        <div class="confirm">
+            <label class="gLabel"><input type="checkbox" class="fChk" onclick="{$action_state}"> Không hiển thị lần nữa.</label>
+        </div>
+    </div>
+</div>

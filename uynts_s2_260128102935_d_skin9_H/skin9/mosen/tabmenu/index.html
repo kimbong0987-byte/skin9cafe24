@@ -1,0 +1,32 @@
+<!--@css(/mosen/tabmenu/tabmenu.css)-->
+<div class="tab_warp">
+    <ul class="mosen_tabs">
+        <li class="active" rel="mosen_tab1">PRODUCT INFO</li>
+        <li class="" rel="mosen_tab2">SIZE GUIDE</li>
+        <li class="" rel="mosen_tab3">교환 &amp; 반품정책</li>
+    </ul>
+    <div class="mosen_tab_container">
+        <div id="mosen_tab1" class="mosen_tab_content">
+            <div module="product_detaildesign" class="tab_info_box">
+
+                <!--
+                    출력 갯수 지정 변수, 없으면 설정된 전체가 나옵니다.
+                    count = 10
+                -->
+                 <table border="1" summary="">
+                        <tbody>
+             
+                <tr class="{$item_display|display} {$item_class}">
+                    <th scope="row">∙ {$item_title}</th>
+                    <td>{$item_content}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+        <div id="mosen_tab2" class="mosen_tab_content"><p class="sizeinfo">사이즈 측정 방법에 따라 0.5 ~ 3cm 정도 차이가 있을 수 있습니다.</p></div>
+        <div id="mosen_tab3" class="mosen_tab_content"><p class="return" module="product_additional">{$exchange_info}</p></div>
+    </div>
+</div>
+
+<!--@js(/mosen/tabmenu/tabmenu.js)-->

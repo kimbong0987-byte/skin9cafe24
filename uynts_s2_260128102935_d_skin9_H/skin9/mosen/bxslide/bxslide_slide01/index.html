@@ -1,0 +1,31 @@
+
+<link href="/mosen/bxslide/bxslide_slide01/bxslider_slide01.css" rel="stylesheet" />
+<div class="bxslider_slide01_wrapper" module="product_listmain_1">   
+    <!--    
+       $count = 6
+     -->
+        
+    <h2>
+        <span style="display: {$category_title_text_display};">{$category_title_text}</span>
+        <span style="display: {$category_title_img_display};"><img src="{$category_title_img}" alt="{$category_title_text}" /></span>
+    </h2>
+    <ul class="bxslider_slide01">
+        <li><a href="/product/detail.html{$param}"><img src="{$image_small}" alt=""/></a></li>
+        <li><a href="/product/detail.html{$param}"><img src="{$image_small}" alt=""/></a></li>
+    </ul>
+</div>
+<script type="text/javascript">
+    $('.bxslider_slide01').bxSlider({
+        mode: 'horizontal',
+        auto:true,
+        autoDelay:10,
+        autoHover:true,
+        minSlides:1,
+        maxSlides: 10,
+        slideMargin:0,
+        slideWidth:170,
+        moveSlides:1,
+        pause:2000,
+        controls:true,
+});
+    </script>

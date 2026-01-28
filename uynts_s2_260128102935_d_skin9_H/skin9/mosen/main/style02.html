@@ -1,0 +1,168 @@
+<!--@layout(/layout/basic/main.html)-->
+<!--@css(/mosen/main/css/style02.css)-->
+<!--@css(/mosen/main/css/style02_animation.css)-->
+<!--@css(/css/mosen/btn_color.css)-->
+<!--@css(/mosen/fullpage/dist/fullpage.css)-->
+
+<!--[if IE]>
+<script type="text/javascript"> 
+var console = { log: function() {} };
+</script>
+<![endif]-->
+
+<div id="fullpage">
+ 
+    <!--------------------------------------
+    * 1번째 섹션의 텍스트와 링크 부분 입니다. 
+    --------------------------------------->
+	<div class="section" id="style02_1">
+        <!--@import(/mosen/swiper01/index.html)-->
+    </div>
+
+    <!--------------------------------------
+    * 2번째 섹션의 텍스트와 링크 부분 입니다. 
+    --------------------------------------->
+    <div class="section fp-auto-height" id="style02_2">
+        <div id="section2_wrap_01">
+            <div id="title01" class="text move"><a href=""><img src="/web/season2_skin/skin4/images/mainbn2_02.jpg"></a></div>
+            <div id="title02">
+                <h3 class="move">Personal Project</h3>
+                <p class="move">
+                    모센디자인은 다양한 프로젝트와 경험을 토대로<br/>
+                    소비자가 원하는 UI &amp; UX를 중점에 두고 디자인합니다.<br/>
+                    모던하고 감성적인 디자인을 추구하며 고객들의<br/>
+                   웹접근성과 감성을 한번에 사로잡아 매출을 극대화 합니다.<br/>
+                </p>
+                <div  class="move text gray_btn view">
+                    <a href="/product/detail.html?product_no=90&cate_no=42&display_group=1"><span class="btn_text_small ease">MORE VIEW</span></a>    
+                </div>
+            </div>
+        </div>
+        <div id="section2_wrap_02">
+            <div id="title02">
+                <h3 class="move">MORE MAGICAL THAN EVER.</h3>
+                <p class="move">
+                    꺼내는 순간 당신의 모든기기와 사용할 준비 완료.<br/>
+                    통화를 시작하면 또렷하게 전달되는 당신의 목소리
+                </p>
+                <div  class="move text gray_btn view">
+                    <a href="/product/detail.html?product_no=90&cate_no=42&display_group=1"><span class="btn_text_small ease">MORE VIEW</span></a>    
+                </div>
+            </div>
+            <div id="title01" class="text move"><a href=""><img src="/web/season2_skin/skin4/images/mainbn2_03.jpg"></a></div>            
+        </div>
+    </div>
+  
+    <!--------------------------------------
+    * 3번째 섹션의 텍스트와 링크 부분 입니다. 
+    --------------------------------------->
+    <div class="section " id="style02_3">
+        <!--@import(/mosen/main/main_best.html)-->
+    </div>
+       
+    <!--------------------------------------
+    * 4번째 섹션의 텍스트와 링크 부분 입니다. 
+    --------------------------------------->
+    <div class="section fp-auto-height" id="style02_4">
+        <div class="inner">
+            <h2 class="move">BRAND STORY</h2>
+            <span class="line move"></span>
+            <p class="info move">
+                브랜드는 이제 단지 하나의 이름, 하나의 상징에만 국한되지 않습니다.<br/>
+                우리 생활 속에서 시대를 대변하고 변화를 리드하는 거대한 문화가 되었습니다.<br/>
+                이것이 우리가 생각하는 브랜드이며, 그 속에서 문화를 만드는 사람들이 되고자 합니다.<br/>
+                브랜드, 그 이상의 무한함을 창조하고자 합니다.<br/>
+            </p>
+            <div class="section_img">
+                <a href="" class="move"><img src="/web/season2_skin/skin4/images/mainbn2_04.jpg" ></a>
+                <a href="" class="move"><img src="/web/season2_skin/skin4/images/mainbn2_05.jpg" ></a>
+            </div>
+        </div>
+    </div>
+    
+    <!--------------------------------------
+    * 5번째 섹션의 텍스트와 링크 부분 입니다. 
+    --------------------------------------->
+    <div class="section fp-auto-height " id="style02_5">
+        <!--@import(/mosen/main/main_new.html)-->
+    </div>
+    
+    <div class="section fp-auto-height " id="style02_6">
+        <h2 class="move">MEDIA</h2>
+        <span class="line move"></span>
+        <p class="info move">모던하고 감성적인 디자인을 추구하며 고객들의<br/>웹접근성과 감성을 한번에 사로잡아 매출을 극대화 합니다.<br/></p>
+        <div class="full_movie">
+            <iframe src="https://player.vimeo.com/video/458071383?control=1&autoplay=1&muted=1&background=1&loop=1"   frameborder=“0”  data-fullscreeneo="" allowfullscreen allow=autoplay></iframe>
+        </div> 
+    </div>
+
+    <!-- 여섯섯번째 섹션의 하단회사정보 부분 입니다. -->
+    <div id="bottom_dp" class="fp-auto-height section">
+         <!--@import(/layout/mosen/bottom.html)--> 
+    </div>      
+    
+</div>
+
+
+
+
+<script type="text/javascript" src="/mosen/fullpage/dist/fullpage.min.js"></script>
+<script type="text/javascript" src="/mosen/fullpage/vendors/easings.min.js"></script>
+<script type="text/javascript" src="/mosen/fullpage/dist/fullpage.extensions.min.js"></script>
+<script src="/mosen/slick_slide/slick/slick.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript">
+    
+    $('.main_best').slick({
+         infinite: true,
+         slidesToShow: 3,
+         slidesToScroll: 1,
+         autoplay: true,
+         autoplaySpeed: 2000,
+         lazyLoad: 'ondemand', // ondemand progressive anticipated
+         nextArrow:$('.slick-next'),
+         prevArrow:$('.slick-prev'),
+        responsive: [ // 반응형 웹 구현 옵션
+					{  
+						breakpoint: 1024, //화면 사이즈 960px
+						settings: {
+							//위에 옵션이 디폴트 , 여기에 추가하면 그걸로 변경
+							slidesToShow:2
+						} 
+					},
+					{ 
+						breakpoint: 480, //화면 사이즈 768px
+						settings: {	
+							//위에 옵션이 디폴트 , 여기에 추가하면 그걸로 변경
+							slidesToShow:1
+						} 
+					}
+				]
+     });
+    
+    var myFullpage = new fullpage('#fullpage', {
+        anchors: [ ],
+        navigation: false,
+        slidesNavigation: true,
+		navigationPosition: 'right',
+        scrollingSpeed: 1000,
+        autoScrolling: false,
+        fitToSection: false,
+        /*easing: 'easeInExpo',*/
+
+    });
+    
+    $(window).scroll(function() {
+        if($(window).scrollTop() + $(window).height() > $(document).height() - 300 ) {
+            $('#left, .mbi-simpletalk-kakao').removeClass('hide_bg').fadeOut(500);
+            $('#bottom , .ec-base-lookbook').removeClass('move_Top_Out2').addClass('move_Top_In2');
+        } else {
+            $('#left, .mbi-simpletalk-kakao').fadeIn(500);
+            $('#bottom , .ec-base-lookbook').removeClass('move_Top_In2').addClass('move_Top_Out2');   
+        }    
+    });
+</script>
+
+<!--@js(/js/mosen/scroll_css.js)-->
+
+
+

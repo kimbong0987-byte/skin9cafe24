@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>Callbacks - fullPage.js</title>
+	<meta name="author" content="Alvaro Trigo Lopez" />
+	<meta name="description" content="fullPage callback function." />
+	<meta name="keywords"  content="fullpage,jquery,demo,callbac,function,event" />
+	<meta name="Resource-type" content="Document" />
+
+
+	<link rel="stylesheet" type="text/css" href="../jquery.fullPage.css" />
+	<link rel="stylesheet" type="text/css" href="examples.css" />
+
+
+	<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+	<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.1/jquery-ui.min.js"></script>
+
+	<script type="text/javascript" src="../jquery.fullPage.js"></script>
+	<script type="text/javascript" src="examples.jsx"></script>
+
+
+
+<style>
+    #content { padding: 0px; margin: 0px auto 180px; overflow-x: hidden; }
+    #left-category .category ul { display: none; }
+    .main-footer { display: none; }
+   
+    .section { background-position:center center; background-repeat:no-repeat; width:100%; background-size:cover; display:table; table-layout:fixed; background-color:#000; overflow:hidden;  }
+    .section div.link { position: relative; top: 35%; line-height: 5em; text-align: center; }
+    .section div.link a { color: #fff; }
+    .section div.link a:hover { border-bottom: 1px solid #f1f1f1; }
+    
+    #section-footer { width: 100%; padding: 20px 50px 0px; bottom: 0px; background: #fff; z-index: 1; }
+    #section-footer #footer-text { display: inline-block; width: 100%; height:200px; }
+    #section-footer #footer-text ul { width: 30.33336%; margin-right: 3%; border-right: 1px solid #f1f1f1; float: left; line-height: 2.5em; }
+    #section-footer #footer-text ul.company { border-right: 0px; }
+    #section-footer #footer-text ul li { display: block; color: #999; }
+    #section-footer #footer-text ul li span, #footer .footer-wrap ul li a { color: #666; }
+    #section-footer #footer-text ul li span.flatcode, #footer .footer-wrap ul li span.flatcode a { color: #c9c9c9; }
+    #section-footer #footer-text .sns a { padding-right: 5px; display: inline-block; }
+    #section-footer #footer-text .sns span { padding-left: 3px; position: relative; top: -1px; }
+</style>
+
+</head>
+<body>
+
+
+<div id="fullpage">
+    <div class="section" id="section1" style="background-image:url('http://ecudemo40416.cafe24.com//img/main/main01.jpg');">
+        <a href="/product/list.html?cate_no=24"></a>
+    </div>
+	<div class="section" id="section2" style="background-image:url('http://ecudemo40416.cafe24.com//img/main/main05.jpg');">
+        <div class="link">
+            <h4>LOOKBOOK</h4>
+            <h2>16 A/W COLLECTION</h2>
+            <a href="/lookbook.html?cate_no=42.html">VIEW MORE</a>
+        </div>
+    </div>
+    <div class="section white" id="section3" style="background-image:url('http://ecudemo40416.cafe24.com//img/main/main03.jpg');">
+        
+    </div>
+    <div class="section white" id="section-footer">
+        <div id="footer-text">
+            <ul><li><a href="/index.html">HOME</a></li>
+                <li><a href="/member/agreement.html">AGREEMENT</a></li>
+                <li><a href="/member/privacy.html">PRIVACY</a></li>
+                <li><a href="/shopinfo/guide.html">GUIDE</a></li>
+                <li class="sns"><a>FOLLOW</a> 
+                    <span><a href="" target="_blank"><img src="/web/upload/category/editor/2016/05/17/40abe8e4371f4326c20c376cf50b32e5.png" width="14px"/></a></span>
+                    <span><a href="" target="_blank"><img src="/web/upload/category/editor/2016/05/17/b9a80455c2988bee75fadd91b6862299.png" width="14px"/></a></span>
+                </li>
+                <li style="padding-top: 5px">© 2016 LAYERS Vol.2</li>
+            </ul><ul><li><span>CS CENTER</span></li>
+                <br/><li>070-000-0000</li>
+                <li>MON - FRI.AM 10 - PM 07</li>
+                <li>SAT - SUN.HOLY OFF</li>
+                <li>BANK INFO <span>99 210 216 409 KB 김현수</span></li>
+            </ul><ul class="company"><li><span>COMPANY INFO</span></li>
+                <br/><li>COMPANY <span>FLATCODE</span> | OWNER <span>HYUNSOO KIM</span></li>
+                <li>BUSINESS LICENSE <span>123 - 45 - 6789</span></li>
+                <li>MAIL ORDER LICENSE <span>12-서울용산-3456</span></li>
+                <li>CPO <span>HYUNSOO KIM</span> | E-MAIL <span>flatcode.soo@gmail.com</span></li>
+            </ul></div>
+    </div>
+</div>
+<script>		
+    $('#fullpage').fullpage({
+        anchors: ['section-1', 'section-2', 'section-3', 'footer'],
+        navigation: true,
+        navigationPosition: 'right',
+        afterLoad: function(anchorLink, index){
+            if($(".active").hasClass("white") === true) {
+                $('.logo a, #left-category, #left-category a, #right-category a, .category a').css('color', '#fff');
+            } else {
+                $('.logo a, #left-category, #left-category a, #right-category a').css('color', '#000');
+                $('.category a').css('color', '#555');
+            }
+        }
+    });
+</script>
+</body>
+</html>

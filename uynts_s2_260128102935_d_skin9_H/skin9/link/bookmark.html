@@ -1,0 +1,39 @@
+<!--@layout(/layout/basic/popup.html)-->
+<script>
+        /**
+ * 팝업창에 리사이즈 관련
+ */
+
+function setResizePopup() {
+    var iWrapWidth    = $('#popup').width();
+    var iWrapHeight   = $('#popup').height();
+
+    var iWindowWidth  = $(window).width();
+    var iWindowHeight = $(window).height();
+
+    window.resizeBy(iWrapWidth - iWindowWidth, iWrapHeight - iWindowHeight);
+}
+setResizePopup();
+
+// 팝업 페이지 로드가 완료된 후에 리사이징 함수를 다시 호출
+$( window ).load(function() {
+    setResizePopup();
+});
+
+</script>
+
+<div module="link_bookmark" class="ec-base-layer">
+    <!--@css(/css/module/link/bookmark.css)-->
+    <div class="header">
+        <h1>{$mall_name}</h1>
+    </div>
+    <div class="content">
+        <p class="info">
+            <strong>즐겨찾기</strong>가 추가됩니다. <br />추가하시겠습니까?
+        </p>
+    </div>
+    <div class="ec-base-button gColumn">
+        <a href="#none" onclick="{$action_add_bookmark}" class="btnSubmit">추가하기</a>
+        <a href="#none" onclick="{$action_close}" class="btnNormal">취소하기</a>
+    </div>
+</div>

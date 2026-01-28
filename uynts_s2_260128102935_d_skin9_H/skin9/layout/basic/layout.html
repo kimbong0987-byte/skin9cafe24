@@ -1,0 +1,42 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+
+    <head>
+        <!--메타태그 및 스크립트 css 영역-->
+        <!--@import(/layout/mosen/meta_head.html)-->
+    </head>
+    <body>
+
+        <div id="layout_wrap">
+
+            <!--상단 영역-->
+            <!--@import(/layout/mosen/header.html)-->
+            
+            <div id="sub_container">
+                <div id="sub_contents">
+                    <!--@contents-->
+                </div>    
+                
+            </div>
+
+            <!-- 하단영역-->
+            <!--@import(/layout/mosen/bottom.html)-->
+
+        </div>
+    
+        <!--@import(/layout/mosen/progress.html)-->
+        
+        <script>   
+            $(window).scroll(function() {
+                if($(window).scrollTop() + $(window).height() > $(document).height() - 300 ) {
+                    $(' .mbi-simpletalk-kakao').removeClass('hide_bg').fadeOut(500);
+                    $('#bottom , .ec-base-lookbook').removeClass('move_Top_Out2').addClass('move_Top_In2');
+                } else {
+                    $(' .mbi-simpletalk-kakao').fadeIn(500);
+                    $('#bottom , .ec-base-lookbook').removeClass('move_Top_In2').addClass('move_Top_Out2');
+                }
+            });
+        </script>
+
+    </body>
+</html>

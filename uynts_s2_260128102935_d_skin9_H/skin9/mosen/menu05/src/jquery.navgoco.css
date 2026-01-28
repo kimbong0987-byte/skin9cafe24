@@ -1,0 +1,86 @@
+/*
+.nav ul {margin-left:15px;}
+
+.nav {padding: 0px;margin: 0px 0 0 300px;}
+
+.nav > li {position:relative;}
+
+.nav > li li {}
+
+.nav a {color: #aaa;display: block;}
+
+.nav li > a > span {float: right;font-size:19px;font-weight: bolder;display:none;}
+
+.nav li > a:hover > span {color: #fff;}
+
+.nav li > a > span:after {content: '\25be';}
+.nav li.open > a > span:after {content: '\25b4';}
+
+.nav a:hover, .nav li.active > a {color: #000;}
+
+.nav > li.active > a  {}
+
+.nav li a {padding: 2px 10px;}
+
+.nav > li > a {font-size: 14px;line-height: 20px;padding: 4px 10px;text-transform:uppercase;font-weight:bold;}
+
+*/
+
+#left_menu { margin:0px auto 20px;padding: 0px;width:120px;}
+#left_menu .postion { z-index:1; font-size:0; line-height:0;padding:0px 0 0;width:100%;}
+#left_menu ul { }
+#left_menu li { position:relative; z-index:10;  line-height:18px;font-size:14px;padding:0px 0px;text-align:left;}
+#left_menu > li {font-weight:700;text-transform:uppercase;}
+#left_menu li a { display:block; color:#000;padding:0px 0px;letter-spacing:0px;}
+#left_menu li a:hover {color:#aaa;}
+#left_menu .cs_center  {line-height:18px;font-size:12px;font-weight:700;color:#555;}
+#left_menu .cs_box li  {margin:10px auto 10px;font-weight:400;color:#000;text-transform:lowercase;font-size:11px;line-height:16px;font-weight:bold;letter-spacing:0.5px;}
+#left_menu .menu_content span {font-size:11px;letter-spacing:0.2px;line-height:16px;font-weight:normal;}
+#left_menu .global_btn img {height:14px;margin:3px 0 0 0;}
+
+
+/*상단카테고리메뉴*/
+#left_menu .category { margin:0px auto 0px;padding: 10px 0 10px 10px;width:110px;}
+#left_menu .category .postion { z-index:1; font-size:0; line-height:0;padding:0px 0 0;width:100%;}
+#left_menu .category ul {text-align:center; position:relative;display:block;}
+#left_menu .category li { position:relative; z-index:10;  line-height:18px;font-size:12px;padding:0px 0px;font-weight:400;text-transform:uppercase;text-align:left;width:100px;}
+#left_menu .category li a { color:#000;padding:0px;letter-spacing:0px;}
+#left_menu .category li a:hover {color:#aaa;}
+#left_menu .category li.on > a {  }
+
+
+#left_menu li .sub-category { position:absolute; top:-10px;left:100px; z-index:99999999999999990;width:120px; background:#000; overflow:hidden;padding:10px;display:none;}
+#left_menu li .sub-category ul { }
+#left_menu li .sub-category li { padding:0px;width:100%;}
+#left_menu li .sub-category li a {width:100%;line-height:18px;font-size:12px;padding:0px 0px;text-align:left;display:block;color:#fff;font-weight:normal;letter-spacing:0px;}
+#left_menu li .sub-category li a:hover { color:#aaa;}
+
+
+/*
+.nav, .nav ul, .nav li {list-style: none;}
+
+.nav ul {padding: 0;margin: 0 0 0 18px;}
+
+.nav {padding: 4px;margin: 0px 0 0 300px;}
+
+.nav > li {margin: 4px 0;}
+
+.nav > li li {margin: 2px 0;}
+
+.nav a {color: #333;display: block;}
+
+.nav li > a > span {float: right;font-size: 19px;font-weight: bolder;display:none;}
+
+.nav li > a:hover > span {color: #fff;}
+
+.nav li > a > span:after {content: '\25be';}
+.nav li.open > a > span:after {content: '\25b4';}
+
+.nav a:hover, .nav li.active > a {color: #f5f5f5;}
+
+.nav > li.active > a  {}
+
+.nav li a {font-size: 12px;line-height: 18px;padding: 2px 10px;}
+
+.nav > li > a {font-size: 14px;line-height: 20px;padding: 4px 10px;}
+*/

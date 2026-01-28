@@ -1,0 +1,78 @@
+<!--@layout(/layout/basic/layout.html)-->
+<div id="titleArea" module="search_form">
+    <!--@css(/css/module/search/form.css)-->
+    <!--@js(/js/module/search/form.js)-->
+    <h2>검색결과(<span class="count">{$total_count}</span>)건</h2>
+    <span module="Layout_MobileAction">
+        <a href="#none" onclick="{$go_back}"><img src="//img.echosting.cafe24.com/skin/mobile_ko_KR/layout/btn_back.gif" width="33" alt="뒤로가기"></a>
+    </span>
+
+    <div class="searchbox">
+        {$form.keyword}
+        <p class="button"><button type="submit" class="btnStrong">검색</button></p>
+        <button type="button" class="btnDelete">삭제</button>
+    </div>
+
+    <div class="inner">
+        {$form.order_by}
+    </div>
+
+    <p class="empty {$search_fail_display|display}">검색 결과가 없습니다.</p>
+</div>
+
+<!--@js(/js/module/search/result.js)-->
+
+<div module="Search_Result" class="ec-base-product">
+    <!--
+        $count = 12
+        $basket_result = /product/add_basket.html
+        $basket_option = /product/basket_option.html
+    -->
+        <ul class="prdList grid4">
+            <li>
+                <!--@import(/product/like_button.html)-->
+                <div class="thumbnail">
+                    <div class="prdImg">
+                        <a href="{$link_product_detail}" name="anchorBoxName_{$product_no}"><img src="{$image_medium}" id="{$image_medium_id}" alt="{$seo_alt_tag}" /><img src="{$image_tiny}" id="{$image_medium_id}" alt="{$seo_alt_tag}" class="toggle_img" /><span module="product_Imagestyle"><span class="prdIcon {$icon_class_name}" style="background-image:url('{$icon_url}');"></span></span></a>
+                    </div>
+                </div>
+                <div class="description">
+                    <span class="chk"><input type="checkbox" class="{$product_compare_class} {$product_compare_display|display}" /></span>
+                    <p class="name {$product_name_display|display} {$product_name_display|display}"><a href="{$link_product_detail}">{$product_name}</a></p>
+                    <p class="custom {$product_custom|display}"><strike>{$disp_product_custom}</strike></p>
+                    <p class="price {$product_price_display|display} {$product_sale_strike}">{$disp_product_price}<span class="{$product_price_ref_display|display}">{$txt_product_price_ref}</span></p>    
+                    <p class="price sale {$product_sale_visible}">{$prd_price_sale}</p>
+                    <p class="summary">{$summary_desc}</p>
+                    <p class="simple">{$simple_desc}</p>
+                    <div class="promotion">{$soldout_icon} {$stock_icon} {$recommend_icon} {$new_icon} {$product_icons} {$pickup_icon} {$benefit_icons}</div>
+                </div>
+            </li>
+            <li>
+                <!--@import(/product/like_button.html)-->
+                <div class="thumbnail">
+                    <div class="prdImg">
+                        <a href="{$link_product_detail}" name="anchorBoxName_{$product_no}"><img src="{$image_medium}" id="{$image_medium_id}" alt="{$seo_alt_tag}" /><img src="{$image_tiny}" id="{$image_medium_id}" alt="{$seo_alt_tag}" class="toggle_img" /><span module="product_Imagestyle"><span class="prdIcon {$icon_class_name}" style="background-image:url('{$icon_url}');"></span></span></a>
+                    </div>
+                </div>
+                <div class="description">
+                    <span class="chk"><input type="checkbox" class="{$product_compare_class} {$product_compare_display|display}" /></span>
+                    <p class="name {$product_name_display|display}"><a href="{$link_product_detail}">{$product_name}</a></p>
+                    <p class="custom {$product_custom|display}"><strike>{$disp_product_custom}</strike></p>
+                    <p class="price {$product_price_display|display} {$product_sale_strike}">{$disp_product_price}<span class="{$product_price_ref_display|display}">{$txt_product_price_ref}</span></p>    
+                    <p class="price sale {$product_sale_visible}">{$prd_price_sale}</p>
+                    <p class="summary">{$summary_desc}</p>
+                    <p class="simple">{$simple_desc}</p>
+                    <div class="promotion">{$soldout_icon} {$stock_icon} {$recommend_icon} {$new_icon} {$product_icons} {$pickup_icon} {$benefit_icons}</div>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+<div module="search_paging" class="ec-base-paginate typeList">
+    <a href="{$param_before}" class="btnPrev">이전 페이지</a>
+    <ol>
+        <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+        <li><a href="{$param}" class="{$param_class}">{$no}</a></li>
+    </ol>
+    <a href="{$param_next}" class="btnNext">다음 페이지</a>
+</div>

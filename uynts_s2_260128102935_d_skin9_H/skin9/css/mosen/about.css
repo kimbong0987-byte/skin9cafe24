@@ -1,0 +1,26 @@
+.text { line-height:1.4em;font-weight:300;z-index:99999;position:relative; word-break:keep-all;} 
+
+/* about w */
+#company_wrap {width:100%;height:100%;}
+#company_wrap .text {text-align:left;}
+#about_title01 {font-size:1.5rem;letter-spacing:0.5px;margin-bottom:5px;color:#000;  }
+#about_title02 {font-size:3.5rem;letter-spacing:1px;margin-bottom:15px;font-weight:100;color:#000; }
+#about_title02 strong {font-weight:900;}
+#about_title03 {font-size:1.5rem;letter-spacing:0.5px;margin-bottom:50px;font-weight:300;color:#555; }
+
+.about_right {position:absolute;left:58%;margin-top:0px;width:36%;top:50%;z-index:999;transform:translate(0, -50%);}
+.about_left {position:fixed;left:0;top:0;z-index:99;text-align:center;background-position:center center; background-repeat:no-repeat; width:50%;height:100%; background-size:cover;  overflow:hidden;}
+
+
+/* 브라우져 가로 1024픽셀 이하일경우 반응*/
+@media screen and (max-width: 1024px) {
+
+    /* about w */
+    #about_title01 {font-size:1.2rem;}
+    #about_title02 {font-size:2.5rem;}
+    #about_title03 {font-size:1.2rem;}
+
+    .about_right {position:relative;left:10%;margin-top:50px;width:90%;top:auto;z-index:999;margin-bottom:50px;transform:translate(0, 0%);}
+    .about_left {position:relative;left:auto;top:auto;width:100%;height:300px;}
+
+}

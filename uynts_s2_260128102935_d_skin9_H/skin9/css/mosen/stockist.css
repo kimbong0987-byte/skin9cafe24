@@ -1,0 +1,36 @@
+.text { line-height:1.4em;font-weight:300;z-index:99999;position:relative;} 
+ 
+
+/* stockist */
+#stockist_wrap {width:100%;height:100%;}
+#stockist_wrap .text {text-align:left;}
+#stockist_wrap strong {font-weight:900;}
+#stockist_box {position:absolute;width:100%;padding-top:70px;margin-top:150px;z-index:999;}
+.address_wrap {border-bottom:1px solid #000;margin:0 auto 70px;padding-bottom:70px;width:80%;}
+#stockist_box li:last-child {border-bottom:0px;margin-bottom:0;}
+.address_wrap table {}
+.address_wrap table th {width:50px;vertical-align:top;text-align:center;font-size:2rem;line-height:1.2em;}
+.address_wrap table th span i {margin-top:3px;}
+.address_wrap table td {line-height:2em;font-size:1.3rem;color:#000;font-weight:300;}
+.address_wrap table td h2 {font-size:1.5rem;margin-bottom:10px;}
+.stockist_right h1 {position:fixed;left:360px;top:50%;margin-left:-60px;margin-top:-60px;background:#000;color:#fff;z-index:9999;width:120px;height:120px;border-radius:50%;font-size:1.8rem;line-height:120px;vertical-align:middle;text-align:center;}
+
+.stockist_right {position:absolute;left:360px;margin-top:0px;top:0%;height:100%; z-index:99;width:calc(100vw - 460px);}
+.stockist_left {position:fixed;left:0;top:0;z-index:97;text-align:center;background-position:center center; background-repeat:no-repeat; width:360px;height:100%; background-size:cover;  overflow:hidden;border-right:1px solid #000;background-color:#eee;}
+
+
+/* 브라우져 가로 1024픽셀 이하일경우 반응*/
+@media screen and (max-width: 1024px) {
+#stockist_box {position:relative;width:100%;padding-top:70px;margin-top:0;z-index:999;}
+.address_wrap {border-bottom:1px solid #000;margin:0 auto 70px;padding-bottom:70px;width:90%;}
+#stockist_box li:last-child {border-bottom:0px;margin-bottom:0;}
+.address_wrap table {}
+.address_wrap table th {width:30px;vertical-align:top;text-align:left;font-size:2rem;line-height:1.2em;}
+.address_wrap table td {line-height:2em;font-size:1.3rem;color:#000;}
+.address_wrap table td h2 {font-size:1.5rem;margin-bottom:10px;}
+.stockist_right h1 {position:absolute;left:50%;top:0px;margin-left:-95px;margin-top:-20px;background:#000;color:#fff;z-index:9999;width:190px;height:40px;border-radius:20px;font-size:1.8rem;line-height:40px;vertical-align:middle;text-align:center;}
+
+.stockist_right {position:relative;left:0;right:auto;margin-top:0px;width:100%;top:auto;height:auto; z-index:99;}
+.stockist_left {position:relative;left:0;top:0;z-index:97;text-align:center;background-position:center center; background-repeat:no-repeat; width:100%;height:150px; background-size:cover;  overflow:hidden;border-bottom:1px solid #000;background-color:#eee;}
+
+}

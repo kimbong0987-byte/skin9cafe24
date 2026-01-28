@@ -1,0 +1,12 @@
+.xans-mall-urgencycall { overflow:hidden; }
+.xans-mall-urgencycall .required { margin:19px 0 7px; font-size:1.2rem; text-align:right; }
+.xans-mall-urgencycall .ec-base-table.typeWrite { margin:0 0; }
+.xans-mall-urgencycall .ec-base-table.typeWrite th {word-break:keep-all; background:#fff;padding-right:10px;}
+.xans-mall-urgencycall .typeWrite th,
+.xans-mall-urgencycall .typeWrite td {padding-top:15px;padding-bottom:15px;vertical-align:middle;}
+.xans-mall-urgencycall .searchTxt { letter-spacing:-1px; }
+.xans-mall-urgencycall select,
+.xans-mall-urgencycall input[type="text"],
+.xans-mall-urgencycall textarea { width:100%; }
+.xans-mall-urgencycall textarea {height:200px;}
+.xans-mall-urgencycall .ec-base-button { padding:0 0; }

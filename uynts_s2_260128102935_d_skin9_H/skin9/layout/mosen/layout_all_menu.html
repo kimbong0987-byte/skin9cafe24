@@ -1,0 +1,68 @@
+<!-- 
+우측전체메뉴(햄버거메뉴클릭시) 소스 부분입니다.
+-->
+
+<!--@css(/mosen/sidebar_tuxedo/dist/tuxedo-menu.css)-->
+<nav id="sidebar" class="tuxedo-menu">
+    
+    <div class="mobile_menu">
+        <div class="inner"><!--@import(/layout/mosen/layout_leftmenu.html)--></div>    
+    </div>
+    
+    <div class="side_menu">
+        
+        <ul>
+            <h2><a href="/company/about.html">ABOUT</a></h2>
+            <!--@import(/layout/mosen/menu_about.html)-->
+        </ul>
+        <ul module="Layout_category">
+            <h2><a href="/product/list.html?cate_no=42">SHOP</a></h2>
+            <!--@import(/layout/mosen/menu_store.html)-->       
+        </ul>
+        <!--<ul module="Layout_BoardInfo">
+            <h2>COMMUNITY</h2>
+            <!--@import(/layout/mosen/menu_community.html)-->          
+        <!--</ul>-->
+        <ul>
+            <h2><a href="/lookbook/list_basic.html?cate_no=43">COLLECTION</a></h2>
+            <!--@import(/layout/mosen/menu_lookbook.html)-->
+        </ul>
+        <ul>
+            <h2><a href="/lookbook/list_basic.html?cate_no=53">JOURNAL</a></h2>
+         </ul>
+
+        <ul>
+            <h2>MEMBERS</h2>
+            <li module="Layout_statelogoff"><a href="/member/login.html" class="first">login</a></li>     
+            <li module="Layout_statelogoff"><a href="/member/agreement.html">join us</a></li>     
+            <li module="Layout_stateLogon"><a href="{$action_logout}" class="first">logout</a></li>
+            <li module="Layout_stateLogon"><a href="/myshop/index.html">mypage</a></li>
+            <li><a href="/order/basket.html" module="Layout_orderBasketcount">Cart <span>{$basket_count}</span></a></li>
+        </ul>
+        <!--<ul module="myshop_main"> 
+            <h2>MY PAGE</h2>
+            <li class=""><a href="/myshop/order/list.html">order list</a></li>
+            <li module="Layout_stateLogon"><a href="/member/modify.html">my info</a></li>
+            <li><a href="/myshop/mileage/historyList.html">mileage <strong>{$avail_mileage}</strong></a></li>    
+            <li><a href="/myshop/coupon/coupon.html">my coupon <strong>{$coupon_cnt}</strong></a></li>
+            <li class=""><a href="/myshop/deposits/historyList.html">my deposits</a></li>
+            <li class=""><a href="/board/consult/list.html">1:1 board</a></li>
+            <li class=""><a href="/myshop/board_list.html">my board</a></li>
+            <li class=""><a href="/myshop/addr/list.html">my address</a></li>
+            <li><a href="/myshop/wish_list.html" class="wishList">wish list <strong>{$wish_count}</strong></a></li>
+            <li><a href="/myshop/recent_list.html" class="recentList">today view <strong>{$recent_count}</strong></a></li>
+        </ul>-->
+    </div>
+    <div class="close_btn2"><a href="#none"><img src="/web/upload/mosen/btn_close.svg"></a></div> 
+</nav>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+<script src="/mosen/sidebar_tuxedo/dist/tuxedo-menu.js"></script>
+<script>
+    (function ($) {
+        var isFixed = true;
+        $('#sidebar').tuxedoMenu({isFixed: isFixed});
+
+    })(jQuery);
+</script>
+

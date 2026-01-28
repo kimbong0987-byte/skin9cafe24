@@ -1,0 +1,45 @@
+<!--하단회사정보-->
+<div id="bottom"  module="Layout_footer">      
+    <div class="bottom_menu">            
+        <a href="/index.html">HOME</a> 
+        <a href="/member/agreement.html">AGREEMENT</a> 
+        <a href="/member/privacy.html"><b>개인정보취급방침</b></a>
+        <a href="/shopinfo/guide.html">GUIDE</a>
+        <a href="/link/bookmark.html" class="bottom_plus" target="_blank" onclick="winPop(this.href); return false;"><i class="fas fa-plus"></i></a>
+        <a href="#top" class="top_btn"><i class="fas fa-chevron-up"></i></a>
+        <div module="Layout_multishopListitem" class="bottom_language">
+            <ul class="global_btn">
+                <li class="{$selected_class}"><a href="//{$shop_domain}/"><img src="//img.cafe24.com/img/common/global/{$language}_32x24.png" alt="" class="ease"  /></a></li>
+                <li class="{$selected_class}"><a href="//{$shop_domain}/"><img src="//img.cafe24.com/img/common/global/{$language}_32x24.png" alt="" class="ease"  /><span class="name">{$locale_language}</span></a></li>
+            </ul>
+        </div>
+    </div>
+    <hr>
+    <div class="bottom_info">        
+        <!--하단 회사정보-->
+        <ul>
+            <li class="bottom_mypage">
+                <h2>BANK ACCOUNT</h2>
+                <table>
+                    <!--@import(/layout/mosen/layout_bottom_bank.html)-->
+                </table>
+            </li> 
+            <li>
+                <h2>COMPANY INFO</h2>
+                <!--@import(/layout/mosen/layout_bottom_info.html)-->
+            </li> 
+        </ul>
+    </div>
+    <hr>
+    <div class="bottom_linkmenu">
+        <p class="copy" module="Layout_footer">Copyright {$mall_name} All right reserved / <a href="//mosendesign.com" target="_blank">design by MOSEN</a> / Hosting by CAFE24</p>
+        <!--하단에스크로배너 및 기타배너-->
+        <p class="escro"><!--@import(/layout/mosen/layout_bottom_linkmenu.html)--></p>
+    </div>           
+</div>
+
+
+
+
+
+    

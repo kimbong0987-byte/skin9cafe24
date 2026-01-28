@@ -1,0 +1,71 @@
+ 
+<style>
+    #mainpop1 {position:fixed;left:0;top:0;width:100%;height:100%;z-index:99999;background:rgba(0,0,0,0.6); }
+    #mainpop1 .inner {position:relative;width:84%;max-width:500px;padding:0% 0 40px;background:#fff;color:#000;margin:0px auto 0;text-align:center;top:50%;overflow:hidden;transform:translate(0, -50%);}
+    #mainpop1 .inner h2 {margin-bottom:30px;font-size:2.0rem;line-height:1.6em;background:#eee;width:100%;padding:10% 0;font-weight:300;}
+    #mainpop1 .inner strong {font-weight:700;}
+    #mainpop1 .inner h3 {margin-bottom:30px;font-size:1.3rem;line-height:1.8em;font-weight:300;color:#555;padding:3% 0;}
+    
+    #mainpop1 .inner #check {position:absolute;left:0;bottom:0;width:60%;background:#f9f9f9;border:0px solid #000;height:40px;line-height:40px;font-size:1.3rem;}
+    #mainpop1 .inner #close {position:absolute;right:0;bottom:0;width:40%;background:#000;border:0px solid #000;height:40px;line-height:40px;font-size:1.3rem;}
+    #mainpop1 .inner .mainpop_close {color:#fff;display:inline-block;margin:0px auto 0;height:40px;line-height:40px;width:100%;}
+    
+    /* 브라우져 가로 1024픽셀 이하일경우 반응*/
+@media screen and (max-width: 1024px) {
+    #mainpop1 .inner {margin:0px auto 0;}
+    #mainpop1 .inner h2 {margin-bottom:30px;font-size:1.8rem;line-height:1.4em;background:#eee;width:90%;padding:5% 5%;font-weight:300;}
+    #mainpop1 .inner strong {font-weight:700;}
+    #mainpop1 .inner h3 {margin-bottom:30px;font-size:1.2rem;line-height:1.8em;font-weight:300;color:#555;width:90%;padding:0% 5%;}
+    
+    #mainpop1 .inner #check {font-size:1.2rem;}
+    #mainpop1 .inner #close {font-size:1.2rem;}
+    #mainpop1 .inner .mainpop_close {font-size:1.2rem;}
+    }
+</style>
+
+<script src="http://code.jquery.com/jquery-latest.js"></script> 
+<script language="JavaScript">
+    function setCookie( name, value, expiredays ) {
+            var todayDate = new Date();
+            todayDate.setDate( todayDate.getDate() + expiredays ); 
+            document.cookie = name + "=" + escape( value ) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+        }
+        function closePop() {
+            if ( document.pop_form.chkbox.checked ){
+                setCookie( "maindiv", "done" , 1 );
+            }
+            $('#mainpop1, #close').delay(0).fadeOut(100);
+        }    
+</script>
+
+<div id="mainpop1"  style="visibility: visible;">
+    <div class="inner">
+        <h2>
+            더블유 반응형 오리진 스킨은<br/>
+            <strong>별도의 모바일 수정이 필요 없는<br/>
+            100% 반응형 쇼핑몰 스킨</strong>입니다.
+        </h2>
+        <h3>
+            ****<br/>
+            <strong>메인은 총7가지 스타일</strong>로 선택하여 구현이 가능합니다. <br/>
+             "MAIN STYLE" 메뉴를 통해 미리 확인후 선택하여 적용해보세요<br/>
+            ****
+        </h3>
+        <form name="pop_form">
+            <div id="check"><input type="checkbox" name="chkbox" value="checkbox" style="margin-right:5px;">오늘 하루동안 보지 않기</div>
+            <div id="close"><a href="javascript:closePop();" class="mainpop_close">닫기</a></div>
+        </form>
+
+    </div>
+</div>
+
+<script language="Javascript">
+    cookiedata = document.cookie;   
+    if ( cookiedata.indexOf("maindiv=done") < 0 ){     
+        document.all['mainpop1'].style.visibility = "visible";
+    }
+    else {
+        document.all['mainpop1'].style.visibility = "hidden";
+    }
+</script>
+ 

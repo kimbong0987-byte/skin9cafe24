@@ -1,0 +1,47 @@
+.text { line-height:1.4em;font-weight:300;z-index:99999;position:relative;word-break:keep-all;} 
+
+/* location */
+#location_wrap {width:100%;height:100%;}
+#location_wrap .text {text-align:left;}
+#location_wrap strong {font-weight:900;}
+#location_box {position:absolute;left:15%;margin-top:0px;width:70%;top:50%;z-index:999;transform:translate(0, -50%);}
+#location_title01 {font-size:1.5rem;letter-spacing:0.5px;margin-bottom:30px;font-weight:400;color:#000;}
+#location_title02 {font-size:6.5rem;letter-spacing:1px;margin-bottom:35px;font-weight:100;color:#000;margin-left:-2px;}
+#location_title02 img {max-width:100%;}
+#location_title03 {font-size:1.5rem;letter-spacing:0.5px;margin-bottom:50px;font-weight:300;color:#000;}
+#location_info {font-size:1.3rem;letter-spacing:0.5px;margin-bottom:50px;font-weight:300;color:#000;line-height:1.8em;}
+#location_info th {font-size:1.4rem;font-weight:700;width:100px;text-align:left;text-transform:uppercase;padding:5px 0;}
+#location_info td {font-size:1.5rem;font-weight:300;word-break:keep-all;padding:5px 0;}
+#location_info td .time {margin-left:10px;}
+#location_map {margin-bottom:50px;transition-delay:1.2s;white-space:nowrap;}
+#location_map li {display:inline-block;margin:0 10px 0 0;}
+
+#location_info tr.cpo ,
+#location_info tr.mallorder ,
+#location_info tr.business ,
+#location_info tr.bank {display:none;}
+
+.location_right {position:absolute;right:0%;margin-top:0px;width:60%;top:0%;height:100%; z-index:99;}
+.location_bg {position:fixed;right:0%;margin-top:0px;width:60%;top:0%;height:100%;z-index:98;background:rgba(255,255,255,0.8); }
+.location_left {position:fixed;left:0;top:0;z-index:97;text-align:center;background-position:center center; background-repeat:no-repeat; width:100%;height:100%; background-size:cover;  overflow:hidden; }
+
+ 
+
+/* 브라우져 가로 1024픽셀 이하일경우 반응*/
+@media screen and (max-width: 1024px) {
+    
+    .location_left {position:relative;left:auto;top:auto;z-index:97; width:100%;height:300px;}
+    .location_bg {display:none;}
+    .location_right {position:relative;right:auto;margin-top:0px;width:100%;top:auto;}
+    #location_box {position:relative;left:10%;margin-top:50px;width:90%;top:0;transform:translate(0, 0%);}
+    #location_title01 {font-size:1.2rem;}
+    #location_title02 {font-size:3.5rem;}
+    #location_title03 {font-size:1.2rem;}
+    #location_info {font-size:1.2rem;}
+    #location_info th {font-size:1.2rem;}
+    #location_info td {font-size:1.2rem;}
+    #location_map li:last-child span  {border:2px solid #eee;}
+    .text .btn_text {width:120px !important;}
+    
+
+}
